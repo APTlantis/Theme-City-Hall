@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "root": "E:/PUBLISHING/Logos-Themes/.private/visual-preview-dist",
+  "checks": {
+    "/": {
+      "title": "Logos & Themes | Logos & Themes",
+      "status": 200
+    },
+    "/themes/": {
+      "title": "Themes | Logos & Themes",
+      "status": 200
+    },
+    "/themes/apt-ada/": {
+      "title": "apt-Ada | Logos & Themes",
+      "status": 200
+    },
+    "themeImage": true,
+    "/themes/accessibility/": {
+      "title": "Theme accessibility audits | Logos & Themes",
+      "status": 200
+    },
+    "/themes/accessibility/apt-ada/siyuan/": {
+      "title": "apt-Ada · siyuan palette audit | Logos & Themes",
+      "status": 200
+    },
+    "auditDownload": true,
+    "pagefind": true,
+    "mobileNoDocumentOverflow": true
+  },
+  "pageErrors": []
+}

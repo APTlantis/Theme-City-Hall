@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "files": 19931,
+  "tree_sha256": "1cc411e203b17e0a951673480eb80a302511c55fc2b0640b8e163cad0be1a387",
+  "candidate": "E:/PUBLISHING/Logos-Themes/.private/gen-three-2026-12-03/dist",
+  "serving_snapshot": "E:/PUBLISHING/served/Logos-Themes/gen-three-2026-12-03/dist",
+  "rollback_snapshot": "E:/PUBLISHING/served/Logos-Themes/dist"
+}

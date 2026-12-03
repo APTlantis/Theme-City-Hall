@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "workspace": "E:\\EVALUATIONS\\THEME-WORKBOOK",
+  "kernel": "3.8.12",
+  "notebooks": 4,
+  "preserved_document_bytes": 2324,
+  "preserved_view_bytes": 2,
+  "indexed_audit_documents": 1667,
+  "indexed_report_tags": 1560,
+  "live_reports": 1560,
+  "live_themes": 104,
+  "theme_contexts_verified": 3,
+  "search_matches": 1667,
+  "served_asset_verified": true
+}

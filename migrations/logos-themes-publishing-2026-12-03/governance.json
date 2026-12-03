@@ -1,0 +1,7 @@
+{
+  "entity_manifests": "verified",
+  "deployment_link": "verified",
+  "frozen_lockfile": "identical",
+  "compose_change": "theme mount only",
+  "caddyfile": "identical"
+}

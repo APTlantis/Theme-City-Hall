@@ -1,0 +1,25 @@
+[division]
+name = "Aptlantis Visual Engineering"
+root = "E:/"
+canonical_governance = "D:/.city_hall"
+delegated_governance = "E:/CITY-HALL"
+
+[operating_paths]
+pipeline = "E:/PIPELINES/Logos-And-Theming"
+source_assets = "E:/CREATIVE-ASSETS"
+outputs = "E:/THEME-OUTPUTS"
+evaluations = "E:/EVALUATIONS"
+atlas = "E:/CHROMATIC-ATLAS"
+archive = "E:/ARCHIVE"
+
+[services]
+mongodb_uri = "mongodb://127.0.0.1:27018"
+siyuan_workspace = "E:/EVALUATIONS/THEME-WORKBOOK"
+
+[acceptance]
+governance = "passed"
+file_migration = "passed"
+pipeline = "passed"
+mongodb = "passed"
+siyuan = "passed"
+end_to_end = "passed"

@@ -1,0 +1,10 @@
+Capturing production, audit and terminal boundaries
+Staging selected runs
+Traceback (most recent call last):
+  File "E:\PUBLISHING\Logos-Themes\scripts\prepare-refresh.py", line 91, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "E:\PUBLISHING\Logos-Themes\scripts\prepare-refresh.py", line 40, in main
+    assert len(mapping)==46
+           ^^^^^^^^^^^^^^^^
+AssertionError

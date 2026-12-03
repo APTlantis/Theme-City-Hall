@@ -1,0 +1,25 @@
+{
+  "source": "mongodb://127.0.0.1:27017",
+  "destination": "mongodb://127.0.0.1:27018",
+  "server_version": "9.0.4",
+  "service": "AptlantisVisualEngineeringMongoDB",
+  "status": "verified",
+  "comparison": "Initial source, post-dump source, post-restore source and destination inventories match",
+  "databases": {
+    "chromatic_atlas": {
+      "collections": 3,
+      "documents": 1564.0,
+      "archive_sha256": "176040e0a5e32a8bbf385430792856893b60d7df1b249fde7dc077648181241e"
+    },
+    "Theme-Accessibility-Gen1": {
+      "collections": 63,
+      "documents": 1008.0,
+      "archive_sha256": "47f4e0ace340e98df94227b3c443ac676cdf89c121fa839b51b242bcc4d86629"
+    },
+    "Theme-Accessibility-Gen2": {
+      "collections": 41,
+      "documents": 656.0,
+      "archive_sha256": "12e40bf8fa3d03afad0d634435a2b77161644e12d0dcdf46757ef33c3001d081"
+    }
+  }
+}

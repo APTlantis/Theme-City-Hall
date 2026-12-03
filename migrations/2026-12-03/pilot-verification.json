@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "source_sha256": "67de89514225d4a7a95c451a8c7f5eae379fd9b2edd1288455913efd676b290a",
+  "canonical_colors": 32,
+  "targets": 16,
+  "target_files_verified": 152,
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_08",
+      "hue_distance": 64.2338802796279,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "analyzer_artifact": "gen-three:Aptlantis-Ada-v1:siyuan",
+  "atlas": {
+    "canonical": 96,
+    "exported_tokens": 1693,
+    "offline_examples": 31,
+    "sources": 101,
+    "themes": 3
+  }
+}

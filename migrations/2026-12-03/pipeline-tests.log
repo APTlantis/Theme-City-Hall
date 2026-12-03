@@ -1,0 +1,222 @@
+test_batch_skips_unusable_and_writes_summary (test_analyze_palette.PaletteAnalyzerTests.test_batch_skips_unusable_and_writes_summary) ... ok
+test_collision_fails_before_writing (test_analyze_palette.PaletteAnalyzerTests.test_collision_fails_before_writing) ... ok
+test_contrast_rows_use_tested_role_labels (test_analyze_palette.PaletteAnalyzerTests.test_contrast_rows_use_tested_role_labels) ... ok
+test_declared_count_mismatch_is_reported (test_analyze_palette.PaletteAnalyzerTests.test_declared_count_mismatch_is_reported) ... ok
+test_hue_spread_wraps_around (test_analyze_palette.PaletteAnalyzerTests.test_hue_spread_wraps_around) ... ok
+test_no_matches_or_empty_palette_fails (test_analyze_palette.PaletteAnalyzerTests.test_no_matches_or_empty_palette_fails) ... ok
+test_recursive_glob_and_root_naming (test_analyze_palette.PaletteAnalyzerTests.test_recursive_glob_and_root_naming) ... ok
+test_target_glob_writes_distinct_reports (test_analyze_palette.PaletteAnalyzerTests.test_target_glob_writes_distinct_reports) ... ok
+test_target_palette_reads_all_groups_and_declared_roles (test_analyze_palette.PaletteAnalyzerTests.test_target_palette_reads_all_groups_and_declared_roles) ... ok
+test_variable_counts_and_aliases (test_analyze_palette.PaletteAnalyzerTests.test_variable_counts_and_aliases) ... ok
+test_cli_selection_and_json_envelope (test_atlas.AtlasTests.test_cli_selection_and_json_envelope) ... ok
+test_default_collection_includes_both_families_without_merging_identity (test_atlas.AtlasTests.test_default_collection_includes_both_families_without_merging_identity) ... ok
+test_deterministic_outputs_and_both_offline_data_forms (test_atlas.AtlasTests.test_deterministic_outputs_and_both_offline_data_forms) ... ok
+test_inline_data_escapes_markup_and_neutral_hue_is_flagged (test_atlas.AtlasTests.test_inline_data_escapes_markup_and_neutral_hue_is_flagged) ... ok
+test_missing_data_reported_without_inference (test_atlas.AtlasTests.test_missing_data_reported_without_inference) ... ok
+test_mixed_legacy_and_versioned_manifests (test_atlas.AtlasTests.test_mixed_legacy_and_versioned_manifests) ... ok
+test_offline_examples_are_copied_with_dependencies_and_receipts (test_atlas.AtlasTests.test_offline_examples_are_copied_with_dependencies_and_receipts) ... ok
+test_output_guards_and_failed_refresh_preserve_existing_snapshot (test_atlas.AtlasTests.test_output_guards_and_failed_refresh_preserve_existing_snapshot) ... ok
+test_rejects_false_lineage_and_inconsistent_rgb (test_atlas.AtlasTests.test_rejects_false_lineage_and_inconsistent_rgb) ... ok
+test_snapshot_identity_lineage_and_source_receipts (test_atlas.AtlasTests.test_snapshot_identity_lineage_and_source_receipts) ... ok
+test_defaults_budgets_and_deterministic_exports (test_browser_themes.BrowserThemeTests.test_defaults_budgets_and_deterministic_exports) ... FAIL
+test_scoping_native_interfaces_and_coverage (test_browser_themes.BrowserThemeTests.test_scoping_native_interfaces_and_coverage) ... ok
+test_selected_targets_and_review_artifact_links (test_browser_themes.BrowserThemeTests.test_selected_targets_and_review_artifact_links) ... Generating image-derived dark themes...
+Generating image-derived dark themes...
+Error: Output already exists; use --overwrite explicitly
+ok
+test_vendor_integrity_and_fail_closed (test_browser_themes.BrowserThemeTests.test_vendor_integrity_and_fail_closed) ... ok
+test_explicit_preview_preparation_and_fresh_destination (test_finishing.FinishingTests.test_explicit_preview_preparation_and_fresh_destination) ... ok
+test_four_representative_outputs_real_embedding_and_validation (test_finishing.FinishingTests.test_four_representative_outputs_real_embedding_and_validation) ... skipped 'Canonical SESM integration requires the sibling tools and standard'
+test_historical_generic_artifact_lookup_and_bounded_version_inference (test_finishing.FinishingTests.test_historical_generic_artifact_lookup_and_bounded_version_inference) ... ok
+test_invalid_selection_collisions_and_overlap (test_finishing.FinishingTests.test_invalid_selection_collisions_and_overlap) ... ok
+test_invalid_svg_rolls_back_and_existing_destination_is_untouched (test_finishing.FinishingTests.test_invalid_svg_rolls_back_and_existing_destination_is_untouched) ... ok
+test_manifest_hash_mismatch_rejects_before_writing (test_finishing.FinishingTests.test_manifest_hash_mismatch_rejects_before_writing) ... ok
+test_missing_tools_and_invalid_metadata_report_json_errors (test_finishing.FinishingTests.test_missing_tools_and_invalid_metadata_report_json_errors) ... ok
+test_missing_tracer_never_falls_back (test_finishing.FinishingTests.test_missing_tracer_never_falls_back) ... ok
+test_native_palette_preserves_order_fills_labels_and_bounds (test_finishing.FinishingTests.test_native_palette_preserves_order_fills_labels_and_bounds) ... ok
+test_palette_requires_matching_pixels_and_structure (test_finishing.FinishingTests.test_palette_requires_matching_pixels_and_structure) ... ok
+test_trace_finishing_contract_with_stub_and_real_raster_preparation (test_finishing.FinishingTests.test_trace_finishing_contract_with_stub_and_real_raster_preparation) ... FAIL
+test_warning_is_not_reported_as_safe_and_sources_are_rechecked (test_finishing.FinishingTests.test_warning_is_not_reported_as_safe_and_sources_are_rechecked) ... FAIL
+test_artifact_inventory_rejects_traversal_duplicates_and_stale_hashes (test_finishing.TransactionTests.test_artifact_inventory_rejects_traversal_duplicates_and_stale_hashes) ... ok
+test_failed_commit_restores_existing_run (test_finishing.TransactionTests.test_failed_commit_restores_existing_run) ... ok
+test_fresh_transaction_does_not_overwrite_new_destination (test_finishing.TransactionTests.test_fresh_transaction_does_not_overwrite_new_destination) ... ok
+test_canonical_preservation_determinism_and_budget (test_kmindz.KmindzTests.test_canonical_preservation_determinism_and_budget) ... ok
+test_contract_and_identity_are_template_based (test_kmindz.KmindzTests.test_contract_and_identity_are_template_based) ... ok
+test_every_exported_color_is_a_mapped_target_token (test_kmindz.KmindzTests.test_every_exported_color_is_a_mapped_target_token) ... ok
+test_exported_node_text_in_normal_and_selected_states (test_kmindz.KmindzTests.test_exported_node_text_in_normal_and_selected_states) ... ok
+test_native_files_and_common_palette_artifacts (test_kmindz.KmindzTests.test_native_files_and_common_palette_artifacts) ... ok
+test_supplied_contract_provenance_and_previous_single_slot_regression (test_kmindz.KmindzTests.test_supplied_contract_provenance_and_previous_single_slot_regression) ... ok
+test_batch_output_and_collision_guards (test_logo_tools.LogoToolTests.test_batch_output_and_collision_guards) ... Error: batch output directory must be outside the input tree
+ok
+test_ico_frames_and_collision (test_logo_tools.LogoToolTests.test_ico_frames_and_collision) ... ok
+test_svg_embed_preserves_bytes_and_dimensions (test_logo_tools.LogoToolTests.test_svg_embed_preserves_bytes_and_dimensions) ... ok
+test_svg_normalize_and_trace_dependency (test_logo_tools.LogoToolTests.test_svg_normalize_and_trace_dependency) ... Error: [WinError 2] The system cannot find the file specified
+ok
+test_trace_output_contract_with_stub (test_logo_tools.LogoToolTests.test_trace_output_contract_with_stub) ... ok
+test_cli_import_strict_manifest_and_source_preservation (test_mermaid.MermaidTests.test_cli_import_strict_manifest_and_source_preservation) ... ok
+test_fragments_examples_inventories_and_determinism (test_mermaid.MermaidTests.test_fragments_examples_inventories_and_determinism) ... ok
+test_native_mapping_contrast_and_canonical_preservation (test_mermaid.MermaidTests.test_native_mapping_contrast_and_canonical_preservation) ... ok
+test_all_versions_targets_inventory_links_and_preservation (test_output_names.OutputNameTests.test_all_versions_targets_inventory_links_and_preservation) ... ok
+test_cli_missing_and_conflicting_versions_fail_before_extraction (test_output_names.OutputNameTests.test_cli_missing_and_conflicting_versions_fail_before_extraction) ... ok
+test_collision_rejected_without_writing (test_output_names.OutputNameTests.test_collision_rejected_without_writing) ... ok
+test_identity_resolution_and_conflicts (test_output_names.OutputNameTests.test_identity_resolution_and_conflicts) ... ok
+test_import_identity_roundtrip_without_prefix_or_flag (test_output_names.OutputNameTests.test_import_identity_roundtrip_without_prefix_or_flag) ... ok
+test_exported_text_lightness_floor_and_contrast_across_hues (test_pipeline.PipelineTests.test_exported_text_lightness_floor_and_contrast_across_hues) ... ok
+test_extraction_reports_imagemagick_failure_without_stderr (test_pipeline.PipelineTests.test_extraction_reports_imagemagick_failure_without_stderr) ... ok
+test_gamut_and_hue_derivation (test_pipeline.PipelineTests.test_gamut_and_hue_derivation) ... ok
+test_generated_target_palette_names_and_review_links (test_pipeline.PipelineTests.test_generated_target_palette_names_and_review_links) ... Generating image-derived dark themes...
+ok
+test_high_lightness_hover_chroma_attenuation (test_pipeline.PipelineTests.test_high_lightness_hover_chroma_attenuation) ... ok
+test_import_roundtrip_determinism_and_overwrite (test_pipeline.PipelineTests.test_import_roundtrip_determinism_and_overwrite) ... Generating image-derived dark themes...
+Generating image-derived dark themes...
+Error: Output already exists; use --overwrite explicitly
+Generating image-derived dark themes...
+ok
+test_invalid_input_config_and_nonpipeline_overwrite (test_pipeline.PipelineTests.test_invalid_input_config_and_nonpipeline_overwrite) ... Generating image-derived dark themes...
+Error: Expected '=' after a key in a key/value pair (at line 1, column 9)
+Generating image-derived dark themes...
+Error: Unknown configuration section
+Generating image-derived dark themes...
+Error: Refusing to overwrite a non-pipeline directory
+ok
+test_json_envelope_and_bom_configuration (test_pipeline.PipelineTests.test_json_envelope_and_bom_configuration) ... Generating image-derived dark themes...
+ok
+test_math_and_vector_conversion (test_pipeline.PipelineTests.test_math_and_vector_conversion) ... ok
+test_native_exports_and_canonical_immutability (test_pipeline.PipelineTests.test_native_exports_and_canonical_immutability) ... ok
+test_near_black_noise_does_not_consume_visible_color_slots (test_pipeline.PipelineTests.test_near_black_noise_does_not_consume_visible_color_slots) ... ok
+test_powerpoint_metadata_repair_preserves_other_package_bytes (test_pipeline.PipelineTests.test_powerpoint_metadata_repair_preserves_other_package_bytes) ... ok
+test_powerpoint_reference_hash_guard (test_pipeline.PipelineTests.test_powerpoint_reference_hash_guard) ... ok
+test_powerpoint_template_failure_preserves_previous_output (test_pipeline.PipelineTests.test_powerpoint_template_failure_preserves_previous_output) ... Generating image-derived dark themes...
+Error: PowerPoint template unavailable
+ok
+test_powerpoint_timestamp_type_namespace_is_preserved (test_pipeline.PipelineTests.test_powerpoint_timestamp_type_namespace_is_preserved) ... ok
+test_selection_observed_exact32_and_determinism (test_pipeline.PipelineTests.test_selection_observed_exact32_and_determinism) ... ok
+test_semantics_hue_suitability_overrides_and_findings (test_pipeline.PipelineTests.test_semantics_hue_suitability_overrides_and_findings) ... ok
+test_strict_mode_still_writes_failed_results (test_pipeline.PipelineTests.test_strict_mode_still_writes_failed_results) ... Generating image-derived dark themes...
+ok
+test_surface_identity_is_separate_from_black_anchor (test_pipeline.PipelineTests.test_surface_identity_is_separate_from_black_anchor) ... ok
+test_transparency_monochrome_and_insufficient_colors (test_pipeline.PipelineTests.test_transparency_monochrome_and_insufficient_colors) ... ok
+test_budget_fallbacks_and_preservation (test_siyuan.SiYuanTests.test_budget_fallbacks_and_preservation) ... ok
+test_declared_component_contrast_independently (test_siyuan.SiYuanTests.test_declared_component_contrast_independently) ... ok
+test_native_package_and_external_specimen (test_siyuan.SiYuanTests.test_native_package_and_external_specimen) ... ok
+test_native_scoping_and_user_layout_preservation (test_siyuan.SiYuanTests.test_native_scoping_and_user_layout_preservation) ... ok
+test_status_change_is_target_local (test_siyuan.SiYuanTests.test_status_change_is_target_local) ... ok
+test_affected_token_limitations_are_normalized_not_diagnostic_count (test_siyuan_comparison.SiYuanComparisonTests.test_affected_token_limitations_are_normalized_not_diagnostic_count) ... ok
+test_different_token_budgets_use_actual_per_theme_denominators (test_siyuan_comparison.SiYuanComparisonTests.test_different_token_budgets_use_actual_per_theme_denominators) ... ok
+test_failed_artifact_is_explicit_and_never_fabricated_as_zero (test_siyuan_comparison.SiYuanComparisonTests.test_failed_artifact_is_explicit_and_never_fabricated_as_zero) ... ok
+test_families_partition_orphans_and_retain_both_denominators (test_siyuan_comparison.SiYuanComparisonTests.test_families_partition_orphans_and_retain_both_denominators) ... ok
+test_generation_comes_from_catalog_not_artwork_prefix (test_siyuan_comparison.SiYuanComparisonTests.test_generation_comes_from_catalog_not_artwork_prefix) ... ok
+test_local_verification_checks_exact_bytes_and_stays_in_root (test_siyuan_comparison.SiYuanComparisonTests.test_local_verification_checks_exact_bytes_and_stays_in_root) ... ok
+test_overlapping_local_and_native_categories_are_not_summed (test_siyuan_comparison.SiYuanComparisonTests.test_overlapping_local_and_native_categories_are_not_summed) ... ok
+test_round_trip_records_schema_csv_and_fresh_destination (test_siyuan_comparison.SiYuanComparisonTests.test_round_trip_records_schema_csv_and_fresh_destination) ... ok
+test_scope_guards_and_duplicate_ids_prevent_silent_cohort_drift (test_siyuan_comparison.SiYuanComparisonTests.test_scope_guards_and_duplicate_ids_prevent_silent_cohort_drift) ... ok
+test_bypass_validation_and_unrelated_targets (test_surface_chroma.SurfaceChromaTests.test_bypass_validation_and_unrelated_targets) ... ok
+test_cli_exact_disabled_bytes_and_target_isolation (test_surface_chroma.SurfaceChromaTests.test_cli_exact_disabled_bytes_and_target_isolation) ... ok
+test_cli_soft_ceiling_and_invalid_threshold_guards (test_surface_chroma.SurfaceChromaTests.test_cli_soft_ceiling_and_invalid_threshold_guards) ... ok
+test_eligibility_uses_semantic_registry (test_surface_chroma.SurfaceChromaTests.test_eligibility_uses_semantic_registry) ... ok
+test_native_excluded_uses_of_shared_surfaces_keep_original (test_surface_chroma.SurfaceChromaTests.test_native_excluded_uses_of_shared_surfaces_keep_original) ... ok
+test_new_failure_and_hierarchy_collapse_are_visible (test_surface_chroma.SurfaceChromaTests.test_new_failure_and_hierarchy_collapse_are_visible) ... ok
+test_soft_ceiling_boundary_and_exact_below_threshold_preservation (test_surface_chroma.SurfaceChromaTests.test_soft_ceiling_boundary_and_exact_below_threshold_preservation) ... ok
+test_transform_only_registry_surfaces_and_preserve_lineage (test_surface_chroma.SurfaceChromaTests.test_transform_only_registry_surfaces_and_preserve_lineage) ... ok
+test_determinism_and_unchanged_chart_canvas (test_svg_quality.SVGQualityTests.test_determinism_and_unchanged_chart_canvas) ... ok
+test_local_references_and_editable_vector_contract (test_svg_quality.SVGQualityTests.test_local_references_and_editable_vector_contract) ... ok
+test_paints_remain_exported_tokens_at_minimum_budget (test_svg_quality.SVGQualityTests.test_paints_remain_exported_tokens_at_minimum_budget) ... ok
+test_exports_preserve_tokens_and_are_deterministic (test_typora.TyporaTests.test_exports_preserve_tokens_and_are_deterministic) ... ok
+test_native_layout_and_scoped_styles (test_typora.TyporaTests.test_native_layout_and_scoped_styles) ... ok
+test_packaged_specimens_cover_stress_cases (test_typora.TyporaTests.test_packaged_specimens_cover_stress_cases) ... ok
+test_anonymous_layers_are_distinct (test_utilization.UtilizationTests.test_anonymous_layers_are_distinct) ... ok
+test_catalog_rejects_identity_and_embedded_hash_drift (test_utilization.UtilizationTests.test_catalog_rejects_identity_and_embedded_hash_drift) ... ok
+test_cli_database_failure_preserves_local_reports (test_utilization.UtilizationTests.test_cli_database_failure_preserves_local_reports) ... ok
+test_cli_invalid_token_is_processing_failure_and_bad_args_are_two (test_utilization.UtilizationTests.test_cli_invalid_token_is_processing_failure_and_bad_args_are_two) ... ok
+test_cli_json_drilldown_and_no_database_import_for_files (test_utilization.UtilizationTests.test_cli_json_drilldown_and_no_database_import_for_files) ... ok
+test_cli_succeeds_with_limitations_and_keeps_findings_separate (test_utilization.UtilizationTests.test_cli_succeeds_with_limitations_and_keeps_findings_separate) ... ok
+test_clojure_alias_native_and_local_evidence (test_utilization.UtilizationTests.test_clojure_alias_native_and_local_evidence) ... ok
+test_clojure_fixture_hashes_baseline_and_determinism (test_utilization.UtilizationTests.test_clojure_fixture_hashes_baseline_and_determinism) ... ok
+test_comments_and_strings_are_not_references (test_utilization.UtilizationTests.test_comments_and_strings_are_not_references) ... ok
+test_conditions_layers_and_selector_overlap_are_not_collapsed (test_utilization.UtilizationTests.test_conditions_layers_and_selector_overlap_are_not_collapsed) ... ok
+test_custom_property_names_are_case_sensitive (test_utilization.UtilizationTests.test_custom_property_names_are_case_sensitive) ... ok
+test_cycles_terminate_with_scope_evidence (test_utilization.UtilizationTests.test_cycles_terminate_with_scope_evidence) ... ok
+test_database_errors_never_expose_connection_details (test_utilization.UtilizationTests.test_database_errors_never_expose_connection_details) ... ok
+test_declared_alias_mismatch_is_visible (test_utilization.UtilizationTests.test_declared_alias_mismatch_is_visible) ... ok
+test_direct_and_multilevel_aliases (test_utilization.UtilizationTests.test_direct_and_multilevel_aliases) ... ok
+test_disjoint_scope_cycle_is_only_a_candidate (test_utilization.UtilizationTests.test_disjoint_scope_cycle_is_only_a_candidate) ... ok
+test_empty_fallback_and_nested_non_var_functions (test_utilization.UtilizationTests.test_empty_fallback_and_nested_non_var_functions) ... ok
+test_fresh_report_destination_and_source_guards (test_utilization.UtilizationTests.test_fresh_report_destination_and_source_guards) ... ok
+test_hidden_upstream_definition_limits_resolution_finding (test_utilization.UtilizationTests.test_hidden_upstream_definition_limits_resolution_finding) ... ok
+test_host_variable_reference_has_explicit_external_uncertainty (test_utilization.UtilizationTests.test_host_variable_reference_has_explicit_external_uncertainty) ... ok
+test_import_gap_limits_absence_claims_but_preserves_observed_paths (test_utilization.UtilizationTests.test_import_gap_limits_absence_claims_but_preserves_observed_paths) ... ok
+test_later_definition_and_potential_property_consumer_override (test_utilization.UtilizationTests.test_later_definition_and_potential_property_consumer_override) ... ok
+test_local_and_catalog_analysis_agree_except_raw_provenance (test_utilization.UtilizationTests.test_local_and_catalog_analysis_agree_except_raw_provenance) ... ok
+test_missing_variables_and_nested_fallbacks (test_utilization.UtilizationTests.test_missing_variables_and_nested_fallbacks) ... ok
+test_mongo_adapter_is_idempotent_and_writes_only_derived_collection (test_utilization.UtilizationTests.test_mongo_adapter_is_idempotent_and_writes_only_derived_collection) ... ok
+test_native_sink_without_local_consumer (test_utilization.UtilizationTests.test_native_sink_without_local_consumer) ... ok
+test_nested_selector_limit_is_attached_to_its_consumer_path (test_utilization.UtilizationTests.test_nested_selector_limit_is_attached_to_its_consumer_path) ... ok
+test_one_semantic_value_preserves_two_alias_consumer_chains (test_utilization.UtilizationTests.test_one_semantic_value_preserves_two_alias_consumer_chains) ... ok
+test_orphan_chain_is_distinct_from_no_direct_reference (test_utilization.UtilizationTests.test_orphan_chain_is_distinct_from_no_direct_reference) ... ok
+test_primary_and_fallback_witnesses_are_retained (test_utilization.UtilizationTests.test_primary_and_fallback_witnesses_are_retained) ... ok
+test_revisions_preserve_history_and_normalize_token_formatting (test_utilization.UtilizationTests.test_revisions_preserve_history_and_normalize_token_formatting) ... ok
+test_run_uses_authoritative_versioned_manifest (test_utilization.UtilizationTests.test_run_uses_authoritative_versioned_manifest) ... ok
+test_same_color_does_not_merge_semantic_tokens (test_utilization.UtilizationTests.test_same_color_does_not_merge_semantic_tokens) ... ok
+test_shadowing_same_context_and_important (test_utilization.UtilizationTests.test_shadowing_same_context_and_important) ... ok
+test_unknown_native_prefix_does_not_become_a_known_sink (test_utilization.UtilizationTests.test_unknown_native_prefix_does_not_become_a_known_sink) ... ok
+test_unsupported_constructs_complete_with_limitations (test_utilization.UtilizationTests.test_unsupported_constructs_complete_with_limitations) ... ok
+test_unsupported_subtree_only_limits_related_negative_findings (test_utilization.UtilizationTests.test_unsupported_subtree_only_limits_related_negative_findings) ... ok
+test_generated_css_references_are_declared (test_visual_quality.VisualQualityTests.test_generated_css_references_are_declared) ... ok
+test_installed_python_caches_are_not_exported_as_source_examples (test_visual_quality.VisualQualityTests.test_installed_python_caches_are_not_exported_as_source_examples) ... ok
+test_pinned_vendor_dependencies_and_integrity (test_visual_quality.VisualQualityTests.test_pinned_vendor_dependencies_and_integrity) ... ok
+test_shared_chart_values_and_svg_marks (test_visual_quality.VisualQualityTests.test_shared_chart_values_and_svg_marks) ... ok
+test_source_is_escaped_and_generated_assets_match (test_visual_quality.VisualQualityTests.test_source_is_escaped_and_generated_assets_match) ... ok
+test_source_languages_and_substantial_examples (test_visual_quality.VisualQualityTests.test_source_languages_and_substantial_examples) ... ok
+test_website_export_scoping_local_assets_and_safe_name (test_website.WebsiteTests.test_website_export_scoping_local_assets_and_safe_name) ... ok
+test_website_provenance_budget_and_real_contrast_pairs (test_website.WebsiteTests.test_website_provenance_budget_and_real_contrast_pairs) ... ok
+
+======================================================================
+FAIL: test_defaults_budgets_and_deterministic_exports (test_browser_themes.BrowserThemeTests.test_defaults_budgets_and_deterministic_exports)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\PIPELINES\Logos-And-Theming\tests\test_browser_themes.py", line 20, in test_defaults_budgets_and_deterministic_exports
+    self.assertEqual(len(DEFAULTS),15)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 16 != 15
+
+======================================================================
+FAIL: test_trace_finishing_contract_with_stub_and_real_raster_preparation (test_finishing.FinishingTests.test_trace_finishing_contract_with_stub_and_real_raster_preparation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\PIPELINES\Logos-And-Theming\tests\test_finishing.py", line 192, in test_trace_finishing_contract_with_stub_and_real_raster_preparation
+    self.assertEqual(code, 0, err)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Error: [WinError 3] The system cannot find the path specified: 'E:\\PIPELINES\\SESM-Metadata-Embedder\\scripts\\Embed-SESM.py'
+
+
+======================================================================
+FAIL: test_warning_is_not_reported_as_safe_and_sources_are_rechecked (test_finishing.FinishingTests.test_warning_is_not_reported_as_safe_and_sources_are_rechecked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\PIPELINES\Logos-And-Theming\tests\test_finishing.py", line 226, in test_warning_is_not_reported_as_safe_and_sources_are_rechecked
+    self.assertEqual(code, 0, err)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Error: [WinError 3] The system cannot find the path specified: 'E:\\PIPELINES\\SESM-Metadata-Embedder\\scripts\\Embed-SESM.py'
+
+
+----------------------------------------------------------------------
+Ran 151 tests in 78.145s
+
+FAILED (failures=3, skipped=1)
+Generated markdown, codemirror5, codemirror6; 0 contrast failures. Review: C:\Users\ADMINI~1\AppData\Local\Temp\tmp_kbvukr2\run\review.html
+CONVERTED C:\Users\ADMINI~1\AppData\Local\Temp\logo tools b7agfslh\wide logo.png -> C:\Users\ADMINI~1\AppData\Local\Temp\logo tools b7agfslh SVG results\wide logo.svg
+Processed 1 input(s); failures: 0
+CONVERTED C:\Users\ADMINI~1\AppData\Local\Temp\logo tools jek266ub\wide logo.png -> C:\Users\ADMINI~1\AppData\Local\Temp\logo tools jek266ub\icon.ico
+Processed 1 input(s); failures: 0
+SKIP exists: C:\Users\ADMINI~1\AppData\Local\Temp\logo tools jek266ub\icon.ico
+Processed 1 input(s); failures: 0
+CONVERTED C:\Users\ADMINI~1\AppData\Local\Temp\logo tools 9d136igq\wide logo.png -> C:\Users\ADMINI~1\AppData\Local\Temp\logo tools 9d136igq\wrapped.svg
+Processed 1 input(s); failures: 0
+CONVERTED C:\Users\ADMINI~1\AppData\Local\Temp\logo tools i1zrdtci\wide logo.png -> C:\Users\ADMINI~1\AppData\Local\Temp\logo tools i1zrdtci\normalized.svg
+Processed 1 input(s); failures: 0
+CONVERTED C:\Users\ADMINI~1\AppData\Local\Temp\logo tools g9b9a0lm\wide logo.png -> C:\Users\ADMINI~1\AppData\Local\Temp\logo tools g9b9a0lm\traced.svg
+Processed 1 input(s); failures: 0
+Generated windows_terminal, notepad_plus_plus, website; 0 contrast failures. Review: C:\Users\ADMINI~1\AppData\Local\Temp\tmpun1qsqu4\generated\review.html
+Generated windows_terminal, siyuan, typora, powerpoint, alacritty, notepad_plus_plus, sublime_text, svg, syntax_highlighting, data_visualization, website, kmindz, markdown, codemirror5, codemirror6, mermaid; 0 contrast failures. Review: C:\Users\ADMINI~1\AppData\Local\Temp\tmp60hr2zcu\output\review.html
+Generated windows_terminal, siyuan, typora, powerpoint, alacritty, notepad_plus_plus, sublime_text, svg, syntax_highlighting, data_visualization, website, kmindz, markdown, codemirror5, codemirror6, mermaid; 0 contrast failures. Review: C:\Users\ADMINI~1\AppData\Local\Temp\tmp60hr2zcu\output\review.html
+Generated windows_terminal, siyuan, typora, powerpoint, alacritty, notepad_plus_plus, sublime_text, svg, syntax_highlighting, data_visualization, website, kmindz, markdown, codemirror5, codemirror6, mermaid; 435 contrast failures. Review: C:\Users\ADMINI~1\AppData\Local\Temp\tmpti2fga9d\strict\review.html

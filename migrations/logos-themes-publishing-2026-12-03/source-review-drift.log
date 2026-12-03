@@ -1,0 +1,40 @@
+Checking E:/PIPELINES/Logos-And-Theming against the reviewed 2026-11-18 hashes.
+Changed: Logos-And-Theming.manifest.toml
+Changed: PROJECT-READMAP.toml
+Changed: Project-Proposal.md
+Changed: Project-README.md
+Changed: README.md
+Changed: apt_theme/cli.py
+Changed: apt_theme/exporters.py
+Changed: apt_theme/extraction.py
+Changed: apt_theme/output_names.py
+Changed: apt_theme/pipeline.py
+Changed: apt_theme/report.py
+Changed: apt_theme/siyuan.py
+Changed: apt_theme/targets.py
+Changed: docs/ARCHITECTURE.md
+Changed: docs/CHROMATIC-ATLAS.md
+Changed: docs/COMMAND-CONTRACT.md
+Changed: docs/EVALUATOR-START.md
+Changed: docs/HOSTING.md
+Changed: docs/OUTPUT-NAMING.md
+Changed: docs/OUTPUT-REFERENCE.md
+Changed: docs/SIYUAN-STYLING.md
+Changed: docs/TESTING-REFERENCE.md
+Changed: docs/VALIDATION.md
+Changed: profiles.toml
+Changed: pyproject.toml
+Changed: tests/test_browser_themes.py
+Changed: tests/test_finishing.py
+Changed: tests/test_pipeline.py
+New authority file: apt_theme/mermaid.py
+New authority file: apt_theme/surface_chroma.py
+New authority file: tests/test_mermaid.py
+New authority file: tests/test_siyuan_comparison.py
+New authority file: tests/test_surface_chroma.py
+New authority file: tests/test_utilization.py
+New authority file: docs/MERMAID-TARGET.md
+New authority file: docs/SIYUAN-UTILIZATION-COMPARISON.md
+New authority file: docs/SURFACE-CHROMA.md
+New authority file: docs/TOKEN-UTILIZATION.md
+Current test inventory differs from reviewed methods.

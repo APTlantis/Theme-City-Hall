@@ -1,0 +1,940 @@
+{
+  "id": "20261118065954-ig5by71",
+  "name": "Reports",
+  "customColors": [],
+  "viewID": "20261118065954-p6xmjq3",
+  "viewType": "table",
+  "page": 1,
+  "pageSize": 1,
+  "view": {
+    "conditionalColors": null,
+    "id": "20261118065954-p6xmjq3",
+    "icon": "",
+    "name": "All reports",
+    "desc": "",
+    "hideAttrViewName": false,
+    "filters": [
+      {
+        "column": "",
+        "operator": "",
+        "value": null,
+        "combination": "and"
+      }
+    ],
+    "sorts": [
+      {
+        "column": "20261118065954-wlf65rj",
+        "order": "ASC"
+      },
+      {
+        "column": "20261118065954-h3i8dxn",
+        "order": "ASC"
+      }
+    ],
+    "group": null,
+    "pageSize": 20,
+    "showRelationIcon": true,
+    "showIcon": true,
+    "wrapField": false,
+    "groupFolded": false,
+    "groupHidden": 0,
+    "columns": [
+      {
+        "id": "20261118065954-h3i8dxn",
+        "name": "Report",
+        "type": "block",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "285px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-1cj3qti",
+        "name": "Theme",
+        "type": "relation",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "relation": {
+          "avID": "20261118065935-g7ycp71",
+          "isTwoWay": false,
+          "backKeyID": ""
+        },
+        "pin": false,
+        "width": "190px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-wlf65rj",
+        "name": "Generation",
+        "type": "select",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "options": [
+          {
+            "name": "GEN-ONE",
+            "color": "1",
+            "desc": ""
+          },
+          {
+            "name": "GEN-TWO",
+            "color": "2",
+            "desc": ""
+          }
+        ],
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "110px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-y5tq8mi",
+        "name": "Target",
+        "type": "select",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "options": [
+          {
+            "name": "alacritty",
+            "color": "1",
+            "desc": ""
+          },
+          {
+            "name": "codemirror5",
+            "color": "2",
+            "desc": ""
+          },
+          {
+            "name": "codemirror6",
+            "color": "3",
+            "desc": ""
+          },
+          {
+            "name": "data_visualization",
+            "color": "4",
+            "desc": ""
+          },
+          {
+            "name": "kmindz",
+            "color": "5",
+            "desc": ""
+          },
+          {
+            "name": "markdown",
+            "color": "6",
+            "desc": ""
+          },
+          {
+            "name": "notepad_plus_plus",
+            "color": "7",
+            "desc": ""
+          },
+          {
+            "name": "powerpoint",
+            "color": "8",
+            "desc": ""
+          },
+          {
+            "name": "siyuan",
+            "color": "9",
+            "desc": ""
+          },
+          {
+            "name": "sublime_text",
+            "color": "10",
+            "desc": ""
+          },
+          {
+            "name": "svg",
+            "color": "11",
+            "desc": ""
+          },
+          {
+            "name": "syntax_highlighting",
+            "color": "12",
+            "desc": ""
+          },
+          {
+            "name": "typora",
+            "color": "13",
+            "desc": ""
+          },
+          {
+            "name": "website",
+            "color": "14",
+            "desc": ""
+          },
+          {
+            "name": "windows_terminal",
+            "color": "1",
+            "desc": ""
+          }
+        ],
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "150px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-hdyjhm1",
+        "name": "Mode",
+        "type": "select",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "options": [
+          {
+            "name": "declared",
+            "color": "1",
+            "desc": ""
+          },
+          {
+            "name": "recommend",
+            "color": "2",
+            "desc": ""
+          }
+        ],
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-m59phrf",
+        "name": "Tokens",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-35xpw4u",
+        "name": "Unique hex",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-szsds44",
+        "name": "Checks",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-t0bz9zb",
+        "name": "Failures",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "85px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-2vajkwj",
+        "name": "Lowest ratio",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-tqim397",
+        "name": "Lowest pair",
+        "type": "text",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-90mpjue",
+        "name": "Warnings",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "90px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-i6oa9bx",
+        "name": "Warning categories",
+        "type": "mSelect",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "options": [
+          {
+            "name": "contrast_failures",
+            "color": "1",
+            "desc": ""
+          },
+          {
+            "name": "recorded_contrast_mismatch",
+            "color": "2",
+            "desc": ""
+          },
+          {
+            "name": "gamut_mapped_tokens",
+            "color": "3",
+            "desc": ""
+          },
+          {
+            "name": "single_narrow_hue",
+            "color": "4",
+            "desc": ""
+          }
+        ],
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-xi1mna6",
+        "name": "Recorded mismatch count",
+        "type": "number",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "150px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-az06pps",
+        "name": "Last imported",
+        "type": "date",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "dateFormat": "full",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-3pe00mu",
+        "name": "Source path",
+        "type": "text",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-1gzl5ss",
+        "name": "Report identity",
+        "type": "text",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-26nyv84",
+        "name": "Content hash",
+        "type": "text",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-gf830hl",
+        "name": "Review status",
+        "type": "select",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "options": [
+          {
+            "name": "Unreviewed",
+            "color": "1",
+            "desc": ""
+          },
+          {
+            "name": "In review",
+            "color": "2",
+            "desc": ""
+          },
+          {
+            "name": "Action needed",
+            "color": "3",
+            "desc": ""
+          },
+          {
+            "name": "Reviewed",
+            "color": "4",
+            "desc": ""
+          }
+        ],
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "130px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-ooalxsw",
+        "name": "Review notes",
+        "type": "text",
+        "icon": "",
+        "wrap": false,
+        "hidden": true,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "100px",
+        "align": ""
+      },
+      {
+        "id": "20261118065954-elnq061",
+        "name": "Needs re-review",
+        "type": "checkbox",
+        "icon": "",
+        "wrap": false,
+        "hidden": false,
+        "desc": "",
+        "calc": null,
+        "numberFormat": "",
+        "template": "",
+        "pin": false,
+        "width": "120px",
+        "align": ""
+      }
+    ],
+    "rows": [
+      {
+        "id": "20261118070219-vl6bz5k",
+        "cells": [
+          {
+            "id": "20261118070219-43cs0ua",
+            "value": {
+              "id": "20261118070219-43cs0ua",
+              "keyID": "20261118065954-h3i8dxn",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "block",
+              "createdAt": 1795003339851,
+              "updatedAt": 1795004788188,
+              "block": {
+                "id": "20261118063512-r7oto68",
+                "content": "apt-ada-alacritty-audit",
+                "refSubtype": "d",
+                "created": 1795003339851,
+                "updated": 1795004788188
+              }
+            },
+            "valueType": "block",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-8gcrscw",
+            "value": {
+              "id": "20261118070220-8gcrscw",
+              "keyID": "20261118065954-1cj3qti",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "relation",
+              "createdAt": 1795003340875,
+              "updatedAt": 1795004787296,
+              "relation": {
+                "blockIDs": [
+                  "20261118070205-l08avcr"
+                ],
+                "contents": [
+                  {
+                    "id": "20261118070205-y8lv1pj",
+                    "keyID": "20261118065935-xqpmnn5",
+                    "blockID": "20261118070205-l08avcr",
+                    "type": "block",
+                    "createdAt": 1795003325246,
+                    "updatedAt": 1795003518972,
+                    "block": {
+                      "id": "20261118063512-7vg7t9w",
+                      "content": "apt-Ada",
+                      "refSubtype": "d",
+                      "created": 1795003325246,
+                      "updated": 1795003518972
+                    }
+                  }
+                ]
+              }
+            },
+            "valueType": "relation",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-fj8eaho",
+            "value": {
+              "id": "20261118070220-fj8eaho",
+              "keyID": "20261118065954-wlf65rj",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "select",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "mSelect": [
+                {
+                  "content": "GEN-ONE",
+                  "color": "1"
+                }
+              ]
+            },
+            "valueType": "select",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-vuloi1b",
+            "value": {
+              "id": "20261118070220-vuloi1b",
+              "keyID": "20261118065954-y5tq8mi",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "select",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "mSelect": [
+                {
+                  "content": "alacritty",
+                  "color": "1"
+                }
+              ]
+            },
+            "valueType": "select",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-hr2f7p8",
+            "value": {
+              "id": "20261118070220-hr2f7p8",
+              "keyID": "20261118065954-hdyjhm1",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "select",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "mSelect": [
+                {
+                  "content": "declared",
+                  "color": "1"
+                }
+              ]
+            },
+            "valueType": "select",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-mwpflq4",
+            "value": {
+              "id": "20261118070220-mwpflq4",
+              "keyID": "20261118065954-m59phrf",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 20,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "20"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-nmhwdqs",
+            "value": {
+              "id": "20261118070220-nmhwdqs",
+              "keyID": "20261118065954-35xpw4u",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 13,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "13"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-45w9rht",
+            "value": {
+              "id": "20261118070220-45w9rht",
+              "keyID": "20261118065954-szsds44",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 19,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "19"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-w18zdz9",
+            "value": {
+              "id": "20261118070220-w18zdz9",
+              "keyID": "20261118065954-t0bz9zb",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 0,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "0"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-qbgl7lh",
+            "value": {
+              "id": "20261118070220-qbgl7lh",
+              "keyID": "20261118065954-2vajkwj",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 3.04,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "3.04"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-65935xz",
+            "value": {
+              "id": "20261118070220-65935xz",
+              "keyID": "20261118065954-tqim397",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "text",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "text": {
+                "content": "cursor on background"
+              }
+            },
+            "valueType": "text",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-resy8yk",
+            "value": {
+              "id": "20261118070220-resy8yk",
+              "keyID": "20261118065954-90mpjue",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 1,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "1"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-0zu4mxh",
+            "value": {
+              "id": "20261118070220-0zu4mxh",
+              "keyID": "20261118065954-i6oa9bx",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "mSelect",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "mSelect": [
+                {
+                  "content": "gamut_mapped_tokens",
+                  "color": "3"
+                }
+              ]
+            },
+            "valueType": "mSelect",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-vzklywz",
+            "value": {
+              "id": "20261118070220-vzklywz",
+              "keyID": "20261118065954-xi1mna6",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "number",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "number": {
+                "content": 0,
+                "isNotEmpty": true,
+                "format": "",
+                "formattedContent": "0"
+              }
+            },
+            "valueType": "number",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-0hp0ryu",
+            "value": {
+              "id": "20261118070220-0hp0ryu",
+              "keyID": "20261118065954-az06pps",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "date",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004788188,
+              "date": {
+                "content": 1795003325994,
+                "isNotEmpty": true,
+                "hasEndDate": false,
+                "isNotTime": false,
+                "content2": 0,
+                "isNotEmpty2": false,
+                "formattedContent": "November 18, 2026 07:02"
+              }
+            },
+            "valueType": "date",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-hiktn9p",
+            "value": {
+              "id": "20261118070220-hiktn9p",
+              "keyID": "20261118065954-3pe00mu",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "text",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "text": {
+                "content": "output\\gen-one\\apt-Ada\\alacritty\\apt-ada-alacritty-palette.toml"
+              }
+            },
+            "valueType": "text",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-r366frt",
+            "value": {
+              "id": "20261118070220-r366frt",
+              "keyID": "20261118065954-1gzl5ss",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "text",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "text": {
+                "content": "gen-one/apt-Ada/apt-ada-alacritty"
+              }
+            },
+            "valueType": "text",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-34n888y",
+            "value": {
+              "id": "20261118070220-34n888y",
+              "keyID": "20261118065954-26nyv84",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "text",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004787296,
+              "text": {
+                "content": "f586a533b85d8f90096be0e0ddf293154855a7dc91de339ed04ecd4742c220ce"
+              }
+            },
+            "valueType": "text",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-1b9iksh",
+            "value": {
+              "id": "20261118070220-1b9iksh",
+              "keyID": "20261118065954-gf830hl",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "select",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004788188,
+              "mSelect": [
+                {
+                  "content": "Unreviewed",
+                  "color": "1"
+                }
+              ]
+            },
+            "valueType": "select",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-cswni5t",
+            "value": {
+              "id": "20261118070220-cswni5t",
+              "keyID": "20261118065954-ooalxsw",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "text",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004788188,
+              "text": {
+                "content": ""
+              }
+            },
+            "valueType": "text",
+            "color": "",
+            "bgColor": ""
+          },
+          {
+            "id": "20261118070220-83ybut9",
+            "value": {
+              "id": "20261118070220-83ybut9",
+              "keyID": "20261118065954-elnq061",
+              "blockID": "20261118070219-vl6bz5k",
+              "type": "checkbox",
+              "createdAt": 1795003340876,
+              "updatedAt": 1795004788188,
+              "checkbox": {
+                "checked": false
+              }
+            },
+            "valueType": "checkbox",
+            "color": "",
+            "bgColor": ""
+          }
+        ]
+      }
+    ],
+    "rowCount": 1560
+  }
+}

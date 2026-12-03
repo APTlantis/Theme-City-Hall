@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "endpoint": "('127.0.0.1', 27018)",
+  "artifact": "gen-two:apt-Clojure:siyuan",
+  "revision": "0a10d49a65506a6ee133d68a8e1c8373ffed5d11f616fa68bcf54275ff9958d6",
+  "idempotent_write_and_readback": true,
+  "test_namespace_removed": true
+}

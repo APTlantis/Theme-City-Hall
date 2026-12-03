@@ -1,0 +1,21 @@
+{
+  "records": 178024,
+  "destinations": 121729,
+  "origins": {
+    "e-primary": 56295,
+    "d-cts": 56295,
+    "d-production": 55205,
+    "d-designer": 10229
+  },
+  "variants": [],
+  "generation_runs": {
+    "gen-one": 63,
+    "gen-two": 42,
+    "gen-three": 50
+  },
+  "gen_two_outside_audit": [
+    "Aptlantis-Logo"
+  ],
+  "production_git_base": "3cdc7d7df3148bb70c3dc2eb1211dcd45b880126",
+  "primary_git_base": "89804e2ac35f9aa258f87ff196140a68101ee460"
+}

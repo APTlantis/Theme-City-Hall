@@ -1,0 +1,1 @@
+{"status": "ok", "tool": "apt-theme", "version": "0.1.0", "data": {"schema": "aptlantis.chromatic-atlas.v1", "themes": 3, "canonical": 96, "exported_tokens": 1693, "sources": 101, "offline_examples": 31, "findings": [], "output": "E:\\CHROMATIC-ATLAS\\snapshots\\bootstrap-2026-12-03", "read_only": true}, "warnings": [], "errors": []}

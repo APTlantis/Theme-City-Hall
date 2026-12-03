@@ -1,0 +1,43 @@
+[manifest]
+schema = "APTlantis Entity Manifest"
+schema_version = "2.4"
+manifest_type = "directory"
+canonical_name = "CITY-HALL.manifest.toml"
+last_updated = "2026-12-03"
+maintainer = "Herb"
+
+[entity]
+id = "visual-engineering-city-hall"
+title = "CITY-HALL"
+kind = "directory"
+status = "active"
+description = "Delegated charter, registrations, and operating evidence"
+
+[governance]
+primary_standard = "WGS"
+primary_standard_path = "D:/.city_hall/WGS/README.md"
+additional_standards = ["PPS", "SFDS"]
+additional_standard_paths = ["D:/.city_hall/PPS/README.md", "D:/.city_hall/SFDS/README.md"]
+
+[lifecycle]
+state = "active"
+created = "2026-12-03"
+last_updated = "2026-12-03"
+maintainer = "Herb"
+
+[directory]
+path = "E:\\CITY-HALL"
+role = "Delegated charter, registrations, and operating evidence"
+
+[relationships]
+parent = "E:\\"
+workspace = "E:/Visual-Engineering.manifest.toml"
+
+[agent]
+read_first = ["AGENTS.md", "CITY-HALL.manifest.toml", "../CITY-HALL/README.md"]
+notes = "Delegated charter, registrations, and operating evidence. Follow the workspace charter."
+
+[delegation]
+canonical_authority = "D:/.city_hall/CITY-HALL.manifest.toml"
+charter = "README.md"
+jurisdiction = "E:/Visual-Engineering.manifest.toml"

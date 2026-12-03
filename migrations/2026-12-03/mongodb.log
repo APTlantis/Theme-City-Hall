@@ -1,0 +1,674 @@
+2026-12-03T14:12:10.572-0500	writing `chromatic_atlas.theme_artifacts` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:10.572-0500	writing `chromatic_atlas.theme_utilization` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:10.572-0500	writing `chromatic_atlas.atlas` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:10.607-0500	done dumping `chromatic_atlas.theme_utilization` (3 documents)
+2026-12-03T14:12:10.957-0500	done dumping `chromatic_atlas.atlas` (1 document)
+2026-12-03T14:12:11.427-0500	done dumping `chromatic_atlas.theme_artifacts` (1560 documents)
+2026-12-03T14:12:11.547-0500	writing `Theme-Accessibility-Gen1.apt-Nginx` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.548-0500	writing `Theme-Accessibility-Gen1.apt-Dbase` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.549-0500	writing `Theme-Accessibility-Gen1.apt-Typescript` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.550-0500	writing `Theme-Accessibility-Gen1.apt-Ocaml` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.573-0500	done dumping `Theme-Accessibility-Gen1.apt-Dbase` (16 documents)
+2026-12-03T14:12:11.573-0500	writing `Theme-Accessibility-Gen1.apt-Ruby` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.573-0500	done dumping `Theme-Accessibility-Gen1.apt-Nginx` (16 documents)
+2026-12-03T14:12:11.573-0500	writing `Theme-Accessibility-Gen1.apt-Cpan` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.573-0500	done dumping `Theme-Accessibility-Gen1.apt-Typescript` (16 documents)
+2026-12-03T14:12:11.573-0500	writing `Theme-Accessibility-Gen1.apt-React` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.576-0500	done dumping `Theme-Accessibility-Gen1.apt-Ocaml` (16 documents)
+2026-12-03T14:12:11.576-0500	writing `Theme-Accessibility-Gen1.apt-Docker` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.592-0500	done dumping `Theme-Accessibility-Gen1.apt-React` (16 documents)
+2026-12-03T14:12:11.592-0500	writing `Theme-Accessibility-Gen1.apt-Tex` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.593-0500	done dumping `Theme-Accessibility-Gen1.apt-Cpan` (16 documents)
+2026-12-03T14:12:11.594-0500	writing `Theme-Accessibility-Gen1.apt-Malbolge` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.595-0500	done dumping `Theme-Accessibility-Gen1.apt-Ruby` (16 documents)
+2026-12-03T14:12:11.595-0500	writing `Theme-Accessibility-Gen1.apt-Java` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.631-0500	done dumping `Theme-Accessibility-Gen1.apt-Malbolge` (16 documents)
+2026-12-03T14:12:11.631-0500	writing `Theme-Accessibility-Gen1.apt-Mumps` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.636-0500	done dumping `Theme-Accessibility-Gen1.apt-Docker` (16 documents)
+2026-12-03T14:12:11.636-0500	writing `Theme-Accessibility-Gen1.apt-Markdown` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.668-0500	done dumping `Theme-Accessibility-Gen1.apt-Markdown` (16 documents)
+2026-12-03T14:12:11.669-0500	writing `Theme-Accessibility-Gen1.apt-Qbasic-v2` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.670-0500	done dumping `Theme-Accessibility-Gen1.apt-Mumps` (16 documents)
+2026-12-03T14:12:11.670-0500	writing `Theme-Accessibility-Gen1.apt-Lua` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.677-0500	done dumping `Theme-Accessibility-Gen1.apt-Java` (16 documents)
+2026-12-03T14:12:11.677-0500	writing `Theme-Accessibility-Gen1.apt-Prometheus` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.677-0500	done dumping `Theme-Accessibility-Gen1.apt-Tex` (16 documents)
+2026-12-03T14:12:11.678-0500	writing `Theme-Accessibility-Gen1.apt-Flathub` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.719-0500	done dumping `Theme-Accessibility-Gen1.apt-Prometheus` (16 documents)
+2026-12-03T14:12:11.719-0500	writing `Theme-Accessibility-Gen1.apt-Bash` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.722-0500	done dumping `Theme-Accessibility-Gen1.apt-Lua` (16 documents)
+2026-12-03T14:12:11.722-0500	writing `Theme-Accessibility-Gen1.apt-Kotlin` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.723-0500	done dumping `Theme-Accessibility-Gen1.apt-Flathub` (16 documents)
+2026-12-03T14:12:11.723-0500	writing `Theme-Accessibility-Gen1.apt-Python` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.737-0500	done dumping `Theme-Accessibility-Gen1.apt-Qbasic-v2` (16 documents)
+2026-12-03T14:12:11.737-0500	writing `Theme-Accessibility-Gen1.apt-C` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.737-0500	done dumping `Theme-Accessibility-Gen1.apt-Bash` (16 documents)
+2026-12-03T14:12:11.737-0500	writing `Theme-Accessibility-Gen1.apt-Powershell` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.768-0500	done dumping `Theme-Accessibility-Gen1.apt-Python` (16 documents)
+2026-12-03T14:12:11.768-0500	writing `Theme-Accessibility-Gen1.apt-Ansible` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.772-0500	done dumping `Theme-Accessibility-Gen1.apt-Kotlin` (16 documents)
+2026-12-03T14:12:11.772-0500	writing `Theme-Accessibility-Gen1.apt-Prolog` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.774-0500	done dumping `Theme-Accessibility-Gen1.apt-Powershell` (16 documents)
+2026-12-03T14:12:11.774-0500	writing `Theme-Accessibility-Gen1.apt-Scala` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.790-0500	done dumping `Theme-Accessibility-Gen1.apt-Ansible` (16 documents)
+2026-12-03T14:12:11.790-0500	writing `Theme-Accessibility-Gen1.apt-Wasm` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.791-0500	done dumping `Theme-Accessibility-Gen1.apt-Scala` (16 documents)
+2026-12-03T14:12:11.791-0500	writing `Theme-Accessibility-Gen1.apt-Julia-v1` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.792-0500	done dumping `Theme-Accessibility-Gen1.apt-C` (16 documents)
+2026-12-03T14:12:11.793-0500	writing `Theme-Accessibility-Gen1.apt-Lisp` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.820-0500	done dumping `Theme-Accessibility-Gen1.apt-Julia-v1` (16 documents)
+2026-12-03T14:12:11.820-0500	writing `Theme-Accessibility-Gen1.apt-Swift` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.820-0500	done dumping `Theme-Accessibility-Gen1.apt-Wasm` (16 documents)
+2026-12-03T14:12:11.820-0500	writing `Theme-Accessibility-Gen1.apt-Sql` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.827-0500	done dumping `Theme-Accessibility-Gen1.apt-Lisp` (16 documents)
+2026-12-03T14:12:11.827-0500	writing `Theme-Accessibility-Gen1.apt-Toml` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.827-0500	done dumping `Theme-Accessibility-Gen1.apt-Prolog` (16 documents)
+2026-12-03T14:12:11.827-0500	writing `Theme-Accessibility-Gen1.apt-Node` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.839-0500	done dumping `Theme-Accessibility-Gen1.apt-Swift` (16 documents)
+2026-12-03T14:12:11.839-0500	writing `Theme-Accessibility-Gen1.apt-Promis` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.840-0500	done dumping `Theme-Accessibility-Gen1.apt-Sql` (16 documents)
+2026-12-03T14:12:11.842-0500	writing `Theme-Accessibility-Gen1.apt-Clojure` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.857-0500	done dumping `Theme-Accessibility-Gen1.apt-Promis` (16 documents)
+2026-12-03T14:12:11.857-0500	done dumping `Theme-Accessibility-Gen1.apt-Node` (16 documents)
+2026-12-03T14:12:11.857-0500	writing `Theme-Accessibility-Gen1.apt-Bioconductor` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.857-0500	done dumping `Theme-Accessibility-Gen1.apt-Toml` (16 documents)
+2026-12-03T14:12:11.858-0500	writing `Theme-Accessibility-Gen1.apt-Purescript` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.858-0500	writing `Theme-Accessibility-Gen1.apt-Coffeescript` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.874-0500	done dumping `Theme-Accessibility-Gen1.apt-Clojure` (16 documents)
+2026-12-03T14:12:11.874-0500	writing `Theme-Accessibility-Gen1.apt-Grafana` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.884-0500	done dumping `Theme-Accessibility-Gen1.apt-Purescript` (16 documents)
+2026-12-03T14:12:11.884-0500	writing `Theme-Accessibility-Gen1.apt-Zig` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.884-0500	done dumping `Theme-Accessibility-Gen1.apt-Coffeescript` (16 documents)
+2026-12-03T14:12:11.884-0500	writing `Theme-Accessibility-Gen1.apt-Fsharp` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.885-0500	done dumping `Theme-Accessibility-Gen1.apt-Bioconductor` (16 documents)
+2026-12-03T14:12:11.885-0500	writing `Theme-Accessibility-Gen1.apt-R` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.900-0500	done dumping `Theme-Accessibility-Gen1.apt-Grafana` (16 documents)
+2026-12-03T14:12:11.900-0500	writing `Theme-Accessibility-Gen1.apt-Php` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.903-0500	done dumping `Theme-Accessibility-Gen1.apt-Zig` (16 documents)
+2026-12-03T14:12:11.904-0500	writing `Theme-Accessibility-Gen1.apt-Caddy` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.904-0500	done dumping `Theme-Accessibility-Gen1.apt-Fsharp` (16 documents)
+2026-12-03T14:12:11.904-0500	writing `Theme-Accessibility-Gen1.apt-Sgml` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.917-0500	done dumping `Theme-Accessibility-Gen1.apt-Php` (16 documents)
+2026-12-03T14:12:11.917-0500	writing `Theme-Accessibility-Gen1.apt-Qbasic-v1` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.917-0500	done dumping `Theme-Accessibility-Gen1.apt-R` (16 documents)
+2026-12-03T14:12:11.917-0500	writing `Theme-Accessibility-Gen1.apt-Csharp` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.922-0500	done dumping `Theme-Accessibility-Gen1.apt-Sgml` (16 documents)
+2026-12-03T14:12:11.922-0500	writing `Theme-Accessibility-Gen1.apt-Scratch-v1` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.922-0500	done dumping `Theme-Accessibility-Gen1.apt-Caddy` (16 documents)
+2026-12-03T14:12:11.922-0500	writing `Theme-Accessibility-Gen1.apt-Vue` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.941-0500	done dumping `Theme-Accessibility-Gen1.apt-Csharp` (16 documents)
+2026-12-03T14:12:11.941-0500	writing `Theme-Accessibility-Gen1.apt-Cobol` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.944-0500	done dumping `Theme-Accessibility-Gen1.apt-Scratch-v1` (16 documents)
+2026-12-03T14:12:11.944-0500	writing `Theme-Accessibility-Gen1.apt-Kubernetes` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.947-0500	done dumping `Theme-Accessibility-Gen1.apt-Vue` (16 documents)
+2026-12-03T14:12:11.947-0500	writing `Theme-Accessibility-Gen1.apt-Ada` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.948-0500	done dumping `Theme-Accessibility-Gen1.apt-Qbasic-v1` (16 documents)
+2026-12-03T14:12:11.948-0500	writing `Theme-Accessibility-Gen1.apt-Cloudflare` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.965-0500	done dumping `Theme-Accessibility-Gen1.apt-Ada` (16 documents)
+2026-12-03T14:12:11.965-0500	writing `Theme-Accessibility-Gen1.apt-Assembly` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.965-0500	done dumping `Theme-Accessibility-Gen1.apt-Kubernetes` (16 documents)
+2026-12-03T14:12:11.966-0500	writing `Theme-Accessibility-Gen1.apt-Cpp` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.966-0500	done dumping `Theme-Accessibility-Gen1.apt-Cobol` (16 documents)
+2026-12-03T14:12:11.966-0500	writing `Theme-Accessibility-Gen1.apt-Svelte` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.985-0500	done dumping `Theme-Accessibility-Gen1.apt-Cpp` (16 documents)
+2026-12-03T14:12:11.985-0500	writing `Theme-Accessibility-Gen1.apt-Objectivec` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.988-0500	done dumping `Theme-Accessibility-Gen1.apt-Assembly` (16 documents)
+2026-12-03T14:12:11.988-0500	writing `Theme-Accessibility-Gen1.apt-Matlab` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.989-0500	done dumping `Theme-Accessibility-Gen1.apt-Svelte` (16 documents)
+2026-12-03T14:12:11.989-0500	writing `Theme-Accessibility-Gen1.apt-Rust` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:11.989-0500	done dumping `Theme-Accessibility-Gen1.apt-Cloudflare` (16 documents)
+2026-12-03T14:12:11.989-0500	writing `Theme-Accessibility-Gen1.apt-Perl` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:12.007-0500	done dumping `Theme-Accessibility-Gen1.apt-Objectivec` (16 documents)
+2026-12-03T14:12:12.007-0500	writing `Theme-Accessibility-Gen1.apt-Fortran` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:12.008-0500	done dumping `Theme-Accessibility-Gen1.apt-Matlab` (16 documents)
+2026-12-03T14:12:12.008-0500	writing `Theme-Accessibility-Gen1.apt-Nim` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:12.008-0500	done dumping `Theme-Accessibility-Gen1.apt-Perl` (16 documents)
+2026-12-03T14:12:12.008-0500	writing `Theme-Accessibility-Gen1.apt-Blackgold` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:12.038-0500	done dumping `Theme-Accessibility-Gen1.apt-Fortran` (16 documents)
+2026-12-03T14:12:12.038-0500	done dumping `Theme-Accessibility-Gen1.apt-Rust` (16 documents)
+2026-12-03T14:12:12.038-0500	done dumping `Theme-Accessibility-Gen1.apt-Nim` (16 documents)
+2026-12-03T14:12:12.038-0500	writing `Theme-Accessibility-Gen1.apt-Terraform` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:12.038-0500	done dumping `Theme-Accessibility-Gen1.apt-Blackgold` (16 documents)
+2026-12-03T14:12:12.047-0500	done dumping `Theme-Accessibility-Gen1.apt-Terraform` (16 documents)
+2026-12-03T14:12:12.146-0500	writing `Theme-Accessibility-Gen2.apt-Erlang` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.147-0500	writing `Theme-Accessibility-Gen2.apt-Clojure` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.148-0500	writing `Theme-Accessibility-Gen2.apt-D` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.149-0500	writing `Theme-Accessibility-Gen2.dnf-Purescript` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.167-0500	done dumping `Theme-Accessibility-Gen2.dnf-Purescript` (16 documents)
+2026-12-03T14:12:12.167-0500	writing `Theme-Accessibility-Gen2.apt-Codex` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.167-0500	done dumping `Theme-Accessibility-Gen2.apt-Erlang` (16 documents)
+2026-12-03T14:12:12.167-0500	writing `Theme-Accessibility-Gen2.dnf-Zig` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.167-0500	done dumping `Theme-Accessibility-Gen2.apt-Clojure` (16 documents)
+2026-12-03T14:12:12.167-0500	writing `Theme-Accessibility-Gen2.apt-Pnpm` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.180-0500	done dumping `Theme-Accessibility-Gen2.apt-Codex` (16 documents)
+2026-12-03T14:12:12.180-0500	writing `Theme-Accessibility-Gen2.dnf-Cloudflare` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.184-0500	done dumping `Theme-Accessibility-Gen2.apt-Pnpm` (16 documents)
+2026-12-03T14:12:12.184-0500	writing `Theme-Accessibility-Gen2.dnf-Julia` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.184-0500	done dumping `Theme-Accessibility-Gen2.apt-D` (16 documents)
+2026-12-03T14:12:12.185-0500	writing `Theme-Accessibility-Gen2.apt-Racket` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.194-0500	done dumping `Theme-Accessibility-Gen2.dnf-Zig` (16 documents)
+2026-12-03T14:12:12.194-0500	writing `Theme-Accessibility-Gen2.apt-Scratch-v2` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.220-0500	done dumping `Theme-Accessibility-Gen2.apt-Racket` (16 documents)
+2026-12-03T14:12:12.220-0500	writing `Theme-Accessibility-Gen2.dnf-Dbase` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.224-0500	done dumping `Theme-Accessibility-Gen2.dnf-Cloudflare` (16 documents)
+2026-12-03T14:12:12.225-0500	writing `Theme-Accessibility-Gen2.apt-Crystal` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.225-0500	done dumping `Theme-Accessibility-Gen2.dnf-Julia` (16 documents)
+2026-12-03T14:12:12.225-0500	writing `Theme-Accessibility-Gen2.dnf-Caddy` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.226-0500	done dumping `Theme-Accessibility-Gen2.apt-Scratch-v2` (16 documents)
+2026-12-03T14:12:12.226-0500	writing `Theme-Accessibility-Gen2.apt-Zig-dark` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.254-0500	done dumping `Theme-Accessibility-Gen2.apt-Crystal` (16 documents)
+2026-12-03T14:12:12.254-0500	writing `Theme-Accessibility-Gen2.dnf-Fsharp` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.261-0500	done dumping `Theme-Accessibility-Gen2.dnf-Dbase` (16 documents)
+2026-12-03T14:12:12.261-0500	writing `Theme-Accessibility-Gen2.apt-StudioNeon` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.261-0500	done dumping `Theme-Accessibility-Gen2.dnf-Caddy` (16 documents)
+2026-12-03T14:12:12.261-0500	writing `Theme-Accessibility-Gen2.dnf-Neonink` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.294-0500	done dumping `Theme-Accessibility-Gen2.dnf-Fsharp` (16 documents)
+2026-12-03T14:12:12.294-0500	writing `Theme-Accessibility-Gen2.dnf-Spark` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.294-0500	done dumping `Theme-Accessibility-Gen2.apt-StudioNeon` (16 documents)
+2026-12-03T14:12:12.294-0500	writing `Theme-Accessibility-Gen2.rpm-Blackgold` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.299-0500	done dumping `Theme-Accessibility-Gen2.apt-Zig-dark` (16 documents)
+2026-12-03T14:12:12.299-0500	writing `Theme-Accessibility-Gen2.apt-Nim` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.300-0500	done dumping `Theme-Accessibility-Gen2.dnf-Neonink` (16 documents)
+2026-12-03T14:12:12.300-0500	writing `Theme-Accessibility-Gen2.dnf-Qbasic` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.315-0500	done dumping `Theme-Accessibility-Gen2.dnf-Spark` (16 documents)
+2026-12-03T14:12:12.315-0500	writing `Theme-Accessibility-Gen2.dnf-Scratch` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.317-0500	done dumping `Theme-Accessibility-Gen2.apt-Nim` (16 documents)
+2026-12-03T14:12:12.317-0500	writing `Theme-Accessibility-Gen2.dnf-Php` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.330-0500	done dumping `Theme-Accessibility-Gen2.dnf-Qbasic` (16 documents)
+2026-12-03T14:12:12.330-0500	writing `Theme-Accessibility-Gen2.apt-R` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.330-0500	done dumping `Theme-Accessibility-Gen2.rpm-Blackgold` (16 documents)
+2026-12-03T14:12:12.330-0500	writing `Theme-Accessibility-Gen2.dnf-Assembly` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.338-0500	done dumping `Theme-Accessibility-Gen2.dnf-Php` (16 documents)
+2026-12-03T14:12:12.338-0500	writing `Theme-Accessibility-Gen2.apt-Factor` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.338-0500	done dumping `Theme-Accessibility-Gen2.dnf-Scratch` (16 documents)
+2026-12-03T14:12:12.338-0500	writing `Theme-Accessibility-Gen2.apt-Swift` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.351-0500	done dumping `Theme-Accessibility-Gen2.dnf-Assembly` (16 documents)
+2026-12-03T14:12:12.351-0500	writing `Theme-Accessibility-Gen2.apt-Blueslate` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.355-0500	done dumping `Theme-Accessibility-Gen2.apt-R` (16 documents)
+2026-12-03T14:12:12.355-0500	writing `Theme-Accessibility-Gen2.dnf-R` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.372-0500	done dumping `Theme-Accessibility-Gen2.apt-Blueslate` (16 documents)
+2026-12-03T14:12:12.372-0500	writing `Theme-Accessibility-Gen2.dnf-Sgml` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.372-0500	done dumping `Theme-Accessibility-Gen2.dnf-R` (16 documents)
+2026-12-03T14:12:12.372-0500	writing `Theme-Accessibility-Gen2.apt-Neonink` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.373-0500	done dumping `Theme-Accessibility-Gen2.apt-Factor` (16 documents)
+2026-12-03T14:12:12.373-0500	writing `Theme-Accessibility-Gen2.dnf-Coffeescript` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.373-0500	done dumping `Theme-Accessibility-Gen2.apt-Swift` (16 documents)
+2026-12-03T14:12:12.373-0500	writing `Theme-Accessibility-Gen2.dnf-Powershell` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.393-0500	done dumping `Theme-Accessibility-Gen2.dnf-Coffeescript` (16 documents)
+2026-12-03T14:12:12.393-0500	writing `Theme-Accessibility-Gen2.dnf-Crystal` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.396-0500	done dumping `Theme-Accessibility-Gen2.dnf-Powershell` (16 documents)
+2026-12-03T14:12:12.396-0500	writing `Theme-Accessibility-Gen2.rpm-Crystal` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.396-0500	done dumping `Theme-Accessibility-Gen2.apt-Neonink` (16 documents)
+2026-12-03T14:12:12.396-0500	writing `Theme-Accessibility-Gen2.apt-Spark` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.405-0500	done dumping `Theme-Accessibility-Gen2.dnf-Sgml` (16 documents)
+2026-12-03T14:12:12.405-0500	writing `Theme-Accessibility-Gen2.dnf-Ada` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.406-0500	done dumping `Theme-Accessibility-Gen2.dnf-Crystal` (16 documents)
+2026-12-03T14:12:12.406-0500	writing `Theme-Accessibility-Gen2.apt-Qbasic` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.422-0500	done dumping `Theme-Accessibility-Gen2.dnf-Ada` (16 documents)
+2026-12-03T14:12:12.422-0500	writing `Theme-Accessibility-Gen2.dnf-QBasic_v2` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.422-0500	done dumping `Theme-Accessibility-Gen2.rpm-Crystal` (16 documents)
+2026-12-03T14:12:12.422-0500	writing `Theme-Accessibility-Gen2.dnf-Flathub` to "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:12.422-0500	done dumping `Theme-Accessibility-Gen2.apt-Spark` (16 documents)
+2026-12-03T14:12:12.430-0500	done dumping `Theme-Accessibility-Gen2.apt-Qbasic` (16 documents)
+2026-12-03T14:12:12.440-0500	done dumping `Theme-Accessibility-Gen2.dnf-QBasic_v2` (16 documents)
+2026-12-03T14:12:12.440-0500	done dumping `Theme-Accessibility-Gen2.dnf-Flathub` (16 documents)
+[SC] CreateService SUCCESS
+2026-12-03T14:12:16.452-0500	preparing collections to restore from
+2026-12-03T14:12:16.457-0500	reading metadata for `chromatic_atlas.theme_utilization` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.458-0500	reading metadata for `chromatic_atlas.theme_artifacts` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.458-0500	reading metadata for `chromatic_atlas.atlas` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.495-0500	restoring `chromatic_atlas.theme_utilization` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.525-0500	finished restoring `chromatic_atlas.theme_utilization` (3 documents, 0 failures)
+2026-12-03T14:12:16.536-0500	restoring `chromatic_atlas.atlas` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.570-0500	restoring `chromatic_atlas.theme_artifacts` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\chromatic_atlas.archive.gz`"
+2026-12-03T14:12:16.722-0500	finished restoring `chromatic_atlas.atlas` (1 document, 0 failures)
+2026-12-03T14:12:17.121-0500	finished restoring `chromatic_atlas.theme_artifacts` (1560 documents, 0 failures)
+2026-12-03T14:12:17.121-0500	no indexes to restore for collection `chromatic_atlas.theme_utilization`
+2026-12-03T14:12:17.121-0500	no indexes to restore for collection `chromatic_atlas.theme_artifacts`
+2026-12-03T14:12:17.121-0500	no indexes to restore for collection `chromatic_atlas.atlas`
+2026-12-03T14:12:17.121-0500	1564 document(s) restored successfully. 0 document(s) failed to restore.
+2026-12-03T14:12:17.190-0500	preparing collections to restore from
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Assembly` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Ansible` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Dbase` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Docker` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Prometheus` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Malbolge` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Java` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Ruby` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Sgml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Lua` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Fsharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Mumps` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Python` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Qbasic-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Vue` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Cloudflare` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-React` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Php` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Kubernetes` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Cpan` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.195-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Csharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Flathub` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Prolog` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Scala` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Blackgold` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Qbasic-v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-C` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Julia-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Purescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.196-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Scratch-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Markdown` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Terraform` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Caddy` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Bash` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Toml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Coffeescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Nginx` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Grafana` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Clojure` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Cpp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Sql` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Kotlin` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Powershell` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Matlab` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Svelte` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Cobol` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Perl` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Bioconductor` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Swift` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Typescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Nim` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Ocaml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Lisp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Rust` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Fortran` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Ada` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Promis` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Tex` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Wasm` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Zig` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Objectivec` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.197-0500	reading metadata for `Theme-Accessibility-Gen1.apt-Node` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.226-0500	restoring `Theme-Accessibility-Gen1.apt-Nginx` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.241-0500	restoring `Theme-Accessibility-Gen1.apt-Ocaml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.261-0500	restoring `Theme-Accessibility-Gen1.apt-Dbase` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.283-0500	restoring `Theme-Accessibility-Gen1.apt-Typescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.314-0500	finished restoring `Theme-Accessibility-Gen1.apt-Ocaml` (16 documents, 0 failures)
+2026-12-03T14:12:17.345-0500	finished restoring `Theme-Accessibility-Gen1.apt-Nginx` (16 documents, 0 failures)
+2026-12-03T14:12:17.349-0500	finished restoring `Theme-Accessibility-Gen1.apt-Dbase` (16 documents, 0 failures)
+2026-12-03T14:12:17.351-0500	finished restoring `Theme-Accessibility-Gen1.apt-Typescript` (16 documents, 0 failures)
+2026-12-03T14:12:17.363-0500	restoring `Theme-Accessibility-Gen1.apt-Ruby` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.375-0500	restoring `Theme-Accessibility-Gen1.apt-React` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.387-0500	restoring `Theme-Accessibility-Gen1.apt-Cpan` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.405-0500	finished restoring `Theme-Accessibility-Gen1.apt-React` (16 documents, 0 failures)
+2026-12-03T14:12:17.424-0500	finished restoring `Theme-Accessibility-Gen1.apt-Cpan` (16 documents, 0 failures)
+2026-12-03T14:12:17.427-0500	finished restoring `Theme-Accessibility-Gen1.apt-Ruby` (16 documents, 0 failures)
+2026-12-03T14:12:17.438-0500	restoring `Theme-Accessibility-Gen1.apt-Malbolge` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.450-0500	restoring `Theme-Accessibility-Gen1.apt-Docker` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.464-0500	finished restoring `Theme-Accessibility-Gen1.apt-Docker` (16 documents, 0 failures)
+2026-12-03T14:12:17.467-0500	finished restoring `Theme-Accessibility-Gen1.apt-Malbolge` (16 documents, 0 failures)
+2026-12-03T14:12:17.476-0500	restoring `Theme-Accessibility-Gen1.apt-Mumps` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.489-0500	restoring `Theme-Accessibility-Gen1.apt-Markdown` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.500-0500	restoring `Theme-Accessibility-Gen1.apt-Java` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.529-0500	finished restoring `Theme-Accessibility-Gen1.apt-Markdown` (16 documents, 0 failures)
+2026-12-03T14:12:17.545-0500	finished restoring `Theme-Accessibility-Gen1.apt-Mumps` (16 documents, 0 failures)
+2026-12-03T14:12:17.555-0500	restoring `Theme-Accessibility-Gen1.apt-Tex` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.576-0500	finished restoring `Theme-Accessibility-Gen1.apt-Java` (16 documents, 0 failures)
+2026-12-03T14:12:17.591-0500	finished restoring `Theme-Accessibility-Gen1.apt-Tex` (16 documents, 0 failures)
+2026-12-03T14:12:17.600-0500	restoring `Theme-Accessibility-Gen1.apt-Prometheus` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.614-0500	restoring `Theme-Accessibility-Gen1.apt-Lua` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.643-0500	finished restoring `Theme-Accessibility-Gen1.apt-Prometheus` (16 documents, 0 failures)
+2026-12-03T14:12:17.654-0500	restoring `Theme-Accessibility-Gen1.apt-Flathub` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.660-0500	finished restoring `Theme-Accessibility-Gen1.apt-Lua` (16 documents, 0 failures)
+2026-12-03T14:12:17.665-0500	finished restoring `Theme-Accessibility-Gen1.apt-Flathub` (16 documents, 0 failures)
+2026-12-03T14:12:17.694-0500	restoring `Theme-Accessibility-Gen1.apt-Qbasic-v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.706-0500	restoring `Theme-Accessibility-Gen1.apt-Bash` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.733-0500	finished restoring `Theme-Accessibility-Gen1.apt-Qbasic-v2` (16 documents, 0 failures)
+2026-12-03T14:12:17.735-0500	finished restoring `Theme-Accessibility-Gen1.apt-Bash` (16 documents, 0 failures)
+2026-12-03T14:12:17.748-0500	restoring `Theme-Accessibility-Gen1.apt-Python` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.766-0500	restoring `Theme-Accessibility-Gen1.apt-Kotlin` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.774-0500	finished restoring `Theme-Accessibility-Gen1.apt-Python` (16 documents, 0 failures)
+2026-12-03T14:12:17.784-0500	restoring `Theme-Accessibility-Gen1.apt-Powershell` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.811-0500	finished restoring `Theme-Accessibility-Gen1.apt-Kotlin` (16 documents, 0 failures)
+2026-12-03T14:12:17.813-0500	finished restoring `Theme-Accessibility-Gen1.apt-Powershell` (16 documents, 0 failures)
+2026-12-03T14:12:17.823-0500	restoring `Theme-Accessibility-Gen1.apt-Ansible` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.836-0500	restoring `Theme-Accessibility-Gen1.apt-Scala` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.849-0500	restoring `Theme-Accessibility-Gen1.apt-C` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.872-0500	finished restoring `Theme-Accessibility-Gen1.apt-Scala` (16 documents, 0 failures)
+2026-12-03T14:12:17.888-0500	finished restoring `Theme-Accessibility-Gen1.apt-Ansible` (16 documents, 0 failures)
+2026-12-03T14:12:17.891-0500	finished restoring `Theme-Accessibility-Gen1.apt-C` (16 documents, 0 failures)
+2026-12-03T14:12:17.900-0500	restoring `Theme-Accessibility-Gen1.apt-Julia-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.917-0500	restoring `Theme-Accessibility-Gen1.apt-Wasm` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.934-0500	restoring `Theme-Accessibility-Gen1.apt-Lisp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.940-0500	finished restoring `Theme-Accessibility-Gen1.apt-Julia-v1` (16 documents, 0 failures)
+2026-12-03T14:12:17.944-0500	finished restoring `Theme-Accessibility-Gen1.apt-Wasm` (16 documents, 0 failures)
+2026-12-03T14:12:17.953-0500	restoring `Theme-Accessibility-Gen1.apt-Prolog` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:17.959-0500	finished restoring `Theme-Accessibility-Gen1.apt-Lisp` (16 documents, 0 failures)
+2026-12-03T14:12:17.984-0500	finished restoring `Theme-Accessibility-Gen1.apt-Prolog` (16 documents, 0 failures)
+2026-12-03T14:12:17.992-0500	restoring `Theme-Accessibility-Gen1.apt-Swift` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.004-0500	restoring `Theme-Accessibility-Gen1.apt-Sql` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.009-0500	finished restoring `Theme-Accessibility-Gen1.apt-Swift` (16 documents, 0 failures)
+2026-12-03T14:12:18.015-0500	finished restoring `Theme-Accessibility-Gen1.apt-Sql` (16 documents, 0 failures)
+2026-12-03T14:12:18.024-0500	restoring `Theme-Accessibility-Gen1.apt-Toml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.038-0500	restoring `Theme-Accessibility-Gen1.apt-Promis` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.051-0500	restoring `Theme-Accessibility-Gen1.apt-Node` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.057-0500	finished restoring `Theme-Accessibility-Gen1.apt-Toml` (16 documents, 0 failures)
+2026-12-03T14:12:18.074-0500	finished restoring `Theme-Accessibility-Gen1.apt-Node` (16 documents, 0 failures)
+2026-12-03T14:12:18.077-0500	finished restoring `Theme-Accessibility-Gen1.apt-Promis` (16 documents, 0 failures)
+2026-12-03T14:12:18.086-0500	restoring `Theme-Accessibility-Gen1.apt-Clojure` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.099-0500	restoring `Theme-Accessibility-Gen1.apt-Purescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.105-0500	finished restoring `Theme-Accessibility-Gen1.apt-Clojure` (16 documents, 0 failures)
+2026-12-03T14:12:18.114-0500	restoring `Theme-Accessibility-Gen1.apt-Bioconductor` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.126-0500	restoring `Theme-Accessibility-Gen1.apt-Coffeescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.154-0500	finished restoring `Theme-Accessibility-Gen1.apt-Purescript` (16 documents, 0 failures)
+2026-12-03T14:12:18.157-0500	finished restoring `Theme-Accessibility-Gen1.apt-Bioconductor` (16 documents, 0 failures)
+2026-12-03T14:12:18.185-0500	finished restoring `Theme-Accessibility-Gen1.apt-Coffeescript` (16 documents, 0 failures)
+2026-12-03T14:12:18.195-0500	restoring `Theme-Accessibility-Gen1.apt-Grafana` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.208-0500	restoring `Theme-Accessibility-Gen1.apt-Zig` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.215-0500	finished restoring `Theme-Accessibility-Gen1.apt-Grafana` (16 documents, 0 failures)
+2026-12-03T14:12:18.225-0500	restoring `Theme-Accessibility-Gen1.apt-Fsharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.230-0500	finished restoring `Theme-Accessibility-Gen1.apt-Zig` (16 documents, 0 failures)
+2026-12-03T14:12:18.236-0500	finished restoring `Theme-Accessibility-Gen1.apt-Fsharp` (16 documents, 0 failures)
+2026-12-03T14:12:18.246-0500	restoring `Theme-Accessibility-Gen1.apt-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.257-0500	restoring `Theme-Accessibility-Gen1.apt-Php` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.271-0500	restoring `Theme-Accessibility-Gen1.apt-Sgml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.294-0500	finished restoring `Theme-Accessibility-Gen1.apt-Php` (16 documents, 0 failures)
+2026-12-03T14:12:18.298-0500	finished restoring `Theme-Accessibility-Gen1.apt-R` (16 documents, 0 failures)
+2026-12-03T14:12:18.308-0500	restoring `Theme-Accessibility-Gen1.apt-Caddy` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.314-0500	finished restoring `Theme-Accessibility-Gen1.apt-Sgml` (16 documents, 0 failures)
+2026-12-03T14:12:18.320-0500	finished restoring `Theme-Accessibility-Gen1.apt-Caddy` (16 documents, 0 failures)
+2026-12-03T14:12:18.330-0500	restoring `Theme-Accessibility-Gen1.apt-Csharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.345-0500	restoring `Theme-Accessibility-Gen1.apt-Scratch-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.357-0500	restoring `Theme-Accessibility-Gen1.apt-Qbasic-v1` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.363-0500	finished restoring `Theme-Accessibility-Gen1.apt-Csharp` (16 documents, 0 failures)
+2026-12-03T14:12:18.386-0500	finished restoring `Theme-Accessibility-Gen1.apt-Scratch-v1` (16 documents, 0 failures)
+2026-12-03T14:12:18.396-0500	restoring `Theme-Accessibility-Gen1.apt-Vue` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.401-0500	finished restoring `Theme-Accessibility-Gen1.apt-Qbasic-v1` (16 documents, 0 failures)
+2026-12-03T14:12:18.416-0500	finished restoring `Theme-Accessibility-Gen1.apt-Vue` (16 documents, 0 failures)
+2026-12-03T14:12:18.428-0500	restoring `Theme-Accessibility-Gen1.apt-Kubernetes` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.440-0500	restoring `Theme-Accessibility-Gen1.apt-Ada` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.457-0500	restoring `Theme-Accessibility-Gen1.apt-Cobol` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.478-0500	finished restoring `Theme-Accessibility-Gen1.apt-Ada` (16 documents, 0 failures)
+2026-12-03T14:12:18.481-0500	finished restoring `Theme-Accessibility-Gen1.apt-Kubernetes` (16 documents, 0 failures)
+2026-12-03T14:12:18.484-0500	finished restoring `Theme-Accessibility-Gen1.apt-Cobol` (16 documents, 0 failures)
+2026-12-03T14:12:18.502-0500	restoring `Theme-Accessibility-Gen1.apt-Cloudflare` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.514-0500	restoring `Theme-Accessibility-Gen1.apt-Cpp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.527-0500	restoring `Theme-Accessibility-Gen1.apt-Assembly` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.532-0500	finished restoring `Theme-Accessibility-Gen1.apt-Cpp` (16 documents, 0 failures)
+2026-12-03T14:12:18.543-0500	restoring `Theme-Accessibility-Gen1.apt-Svelte` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.557-0500	finished restoring `Theme-Accessibility-Gen1.apt-Assembly` (16 documents, 0 failures)
+2026-12-03T14:12:18.572-0500	finished restoring `Theme-Accessibility-Gen1.apt-Cloudflare` (16 documents, 0 failures)
+2026-12-03T14:12:18.574-0500	finished restoring `Theme-Accessibility-Gen1.apt-Svelte` (16 documents, 0 failures)
+2026-12-03T14:12:18.584-0500	restoring `Theme-Accessibility-Gen1.apt-Objectivec` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.598-0500	restoring `Theme-Accessibility-Gen1.apt-Matlab` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.610-0500	restoring `Theme-Accessibility-Gen1.apt-Perl` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.615-0500	finished restoring `Theme-Accessibility-Gen1.apt-Objectivec` (16 documents, 0 failures)
+2026-12-03T14:12:18.618-0500	finished restoring `Theme-Accessibility-Gen1.apt-Matlab` (16 documents, 0 failures)
+2026-12-03T14:12:18.621-0500	finished restoring `Theme-Accessibility-Gen1.apt-Perl` (16 documents, 0 failures)
+2026-12-03T14:12:18.631-0500	restoring `Theme-Accessibility-Gen1.apt-Rust` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.642-0500	restoring `Theme-Accessibility-Gen1.apt-Fortran` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.655-0500	restoring `Theme-Accessibility-Gen1.apt-Blackgold` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.668-0500	restoring `Theme-Accessibility-Gen1.apt-Nim` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.696-0500	finished restoring `Theme-Accessibility-Gen1.apt-Rust` (16 documents, 0 failures)
+2026-12-03T14:12:18.713-0500	finished restoring `Theme-Accessibility-Gen1.apt-Nim` (16 documents, 0 failures)
+2026-12-03T14:12:18.716-0500	finished restoring `Theme-Accessibility-Gen1.apt-Blackgold` (16 documents, 0 failures)
+2026-12-03T14:12:18.719-0500	finished restoring `Theme-Accessibility-Gen1.apt-Fortran` (16 documents, 0 failures)
+2026-12-03T14:12:18.729-0500	restoring `Theme-Accessibility-Gen1.apt-Terraform` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen1.archive.gz`"
+2026-12-03T14:12:18.758-0500	finished restoring `Theme-Accessibility-Gen1.apt-Terraform` (16 documents, 0 failures)
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Objectivec`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Prometheus`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Markdown`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Malbolge`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Fsharp`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Cloudflare`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Scala`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Grafana`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Fortran`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-React`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Caddy`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Cpp`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Ruby`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-C`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Scratch-v1`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Clojure`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Svelte`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Java`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Zig`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Ocaml`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Docker`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Vue`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Bash`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Sql`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Nim`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Ansible`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Lua`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Purescript`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Matlab`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Powershell`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Perl`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Rust`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Qbasic-v2`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Python`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Qbasic-v1`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Kubernetes`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Php`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Flathub`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-R`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Cobol`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Ada`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Wasm`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Dbase`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Cpan`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Kotlin`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Assembly`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Mumps`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Csharp`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Julia-v1`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Terraform`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Toml`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Promis`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Sgml`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Nginx`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Typescript`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Prolog`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Blackgold`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Coffeescript`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Swift`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Node`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Bioconductor`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Lisp`
+2026-12-03T14:12:18.758-0500	no indexes to restore for collection `Theme-Accessibility-Gen1.apt-Tex`
+2026-12-03T14:12:18.758-0500	1008 document(s) restored successfully. 0 document(s) failed to restore.
+2026-12-03T14:12:18.816-0500	preparing collections to restore from
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Zig` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Swift` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Qbasic` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Codex` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Cloudflare` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Flathub` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Spark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.apt-D` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.821-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Coffeescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Neonink` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Powershell` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Spark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Zig-dark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Clojure` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Julia` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Neonink` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Factor` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.rpm-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Qbasic` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Caddy` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Erlang` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-StudioNeon` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Php` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Blueslate` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Pnpm` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Purescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Sgml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Scratch-v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Nim` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Ada` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Dbase` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.822-0500	reading metadata for `Theme-Accessibility-Gen2.rpm-Blackgold` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.824-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Racket` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.824-0500	reading metadata for `Theme-Accessibility-Gen2.apt-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.825-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Assembly` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.825-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Scratch` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.826-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-QBasic_v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.826-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Fsharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.826-0500	reading metadata for `Theme-Accessibility-Gen2.dnf-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.847-0500	restoring `Theme-Accessibility-Gen2.apt-Erlang` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.863-0500	restoring `Theme-Accessibility-Gen2.dnf-Purescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.877-0500	restoring `Theme-Accessibility-Gen2.apt-Clojure` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.899-0500	finished restoring `Theme-Accessibility-Gen2.apt-Erlang` (16 documents, 0 failures)
+2026-12-03T14:12:18.914-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Purescript` (16 documents, 0 failures)
+2026-12-03T14:12:18.918-0500	finished restoring `Theme-Accessibility-Gen2.apt-Clojure` (16 documents, 0 failures)
+2026-12-03T14:12:18.929-0500	restoring `Theme-Accessibility-Gen2.apt-Codex` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.942-0500	restoring `Theme-Accessibility-Gen2.apt-D` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.960-0500	finished restoring `Theme-Accessibility-Gen2.apt-Codex` (16 documents, 0 failures)
+2026-12-03T14:12:18.970-0500	restoring `Theme-Accessibility-Gen2.apt-Pnpm` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:18.974-0500	finished restoring `Theme-Accessibility-Gen2.apt-D` (16 documents, 0 failures)
+2026-12-03T14:12:18.981-0500	finished restoring `Theme-Accessibility-Gen2.apt-Pnpm` (16 documents, 0 failures)
+2026-12-03T14:12:18.991-0500	restoring `Theme-Accessibility-Gen2.dnf-Zig` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.004-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Zig` (16 documents, 0 failures)
+2026-12-03T14:12:19.015-0500	restoring `Theme-Accessibility-Gen2.apt-Racket` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.031-0500	restoring `Theme-Accessibility-Gen2.dnf-Cloudflare` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.071-0500	restoring `Theme-Accessibility-Gen2.apt-Scratch-v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.076-0500	finished restoring `Theme-Accessibility-Gen2.apt-Racket` (16 documents, 0 failures)
+2026-12-03T14:12:19.085-0500	restoring `Theme-Accessibility-Gen2.dnf-Julia` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.102-0500	finished restoring `Theme-Accessibility-Gen2.apt-Scratch-v2` (16 documents, 0 failures)
+2026-12-03T14:12:19.106-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Cloudflare` (16 documents, 0 failures)
+2026-12-03T14:12:19.129-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Julia` (16 documents, 0 failures)
+2026-12-03T14:12:19.140-0500	restoring `Theme-Accessibility-Gen2.apt-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.152-0500	restoring `Theme-Accessibility-Gen2.dnf-Dbase` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.158-0500	finished restoring `Theme-Accessibility-Gen2.apt-Crystal` (16 documents, 0 failures)
+2026-12-03T14:12:19.169-0500	restoring `Theme-Accessibility-Gen2.dnf-Caddy` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.174-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Dbase` (16 documents, 0 failures)
+2026-12-03T14:12:19.179-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Caddy` (16 documents, 0 failures)
+2026-12-03T14:12:19.189-0500	restoring `Theme-Accessibility-Gen2.dnf-Fsharp` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.202-0500	restoring `Theme-Accessibility-Gen2.apt-StudioNeon` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.216-0500	restoring `Theme-Accessibility-Gen2.apt-Zig-dark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.223-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Fsharp` (16 documents, 0 failures)
+2026-12-03T14:12:19.240-0500	finished restoring `Theme-Accessibility-Gen2.apt-StudioNeon` (16 documents, 0 failures)
+2026-12-03T14:12:19.250-0500	restoring `Theme-Accessibility-Gen2.dnf-Neonink` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.256-0500	finished restoring `Theme-Accessibility-Gen2.apt-Zig-dark` (16 documents, 0 failures)
+2026-12-03T14:12:19.271-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Neonink` (16 documents, 0 failures)
+2026-12-03T14:12:19.281-0500	restoring `Theme-Accessibility-Gen2.dnf-Spark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.293-0500	restoring `Theme-Accessibility-Gen2.apt-Nim` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.298-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Spark` (16 documents, 0 failures)
+2026-12-03T14:12:19.323-0500	finished restoring `Theme-Accessibility-Gen2.apt-Nim` (16 documents, 0 failures)
+2026-12-03T14:12:19.335-0500	restoring `Theme-Accessibility-Gen2.rpm-Blackgold` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.351-0500	restoring `Theme-Accessibility-Gen2.dnf-Qbasic` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.366-0500	restoring `Theme-Accessibility-Gen2.dnf-Php` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.394-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Qbasic` (16 documents, 0 failures)
+2026-12-03T14:12:19.399-0500	finished restoring `Theme-Accessibility-Gen2.rpm-Blackgold` (16 documents, 0 failures)
+2026-12-03T14:12:19.411-0500	restoring `Theme-Accessibility-Gen2.dnf-Scratch` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.417-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Php` (16 documents, 0 failures)
+2026-12-03T14:12:19.439-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Scratch` (16 documents, 0 failures)
+2026-12-03T14:12:19.449-0500	restoring `Theme-Accessibility-Gen2.dnf-Assembly` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.463-0500	restoring `Theme-Accessibility-Gen2.apt-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.468-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Assembly` (16 documents, 0 failures)
+2026-12-03T14:12:19.474-0500	finished restoring `Theme-Accessibility-Gen2.apt-R` (16 documents, 0 failures)
+2026-12-03T14:12:19.484-0500	restoring `Theme-Accessibility-Gen2.apt-Swift` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.496-0500	restoring `Theme-Accessibility-Gen2.apt-Factor` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.507-0500	restoring `Theme-Accessibility-Gen2.apt-Blueslate` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.520-0500	restoring `Theme-Accessibility-Gen2.dnf-R` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.547-0500	finished restoring `Theme-Accessibility-Gen2.apt-Blueslate` (16 documents, 0 failures)
+2026-12-03T14:12:19.550-0500	finished restoring `Theme-Accessibility-Gen2.dnf-R` (16 documents, 0 failures)
+2026-12-03T14:12:19.553-0500	finished restoring `Theme-Accessibility-Gen2.apt-Swift` (16 documents, 0 failures)
+2026-12-03T14:12:19.556-0500	finished restoring `Theme-Accessibility-Gen2.apt-Factor` (16 documents, 0 failures)
+2026-12-03T14:12:19.565-0500	restoring `Theme-Accessibility-Gen2.dnf-Powershell` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.585-0500	restoring `Theme-Accessibility-Gen2.dnf-Coffeescript` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.610-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Coffeescript` (16 documents, 0 failures)
+2026-12-03T14:12:19.620-0500	restoring `Theme-Accessibility-Gen2.apt-Neonink` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.641-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Powershell` (16 documents, 0 failures)
+2026-12-03T14:12:19.658-0500	finished restoring `Theme-Accessibility-Gen2.apt-Neonink` (16 documents, 0 failures)
+2026-12-03T14:12:19.668-0500	restoring `Theme-Accessibility-Gen2.dnf-Sgml` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.680-0500	restoring `Theme-Accessibility-Gen2.dnf-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.702-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Sgml` (16 documents, 0 failures)
+2026-12-03T14:12:19.705-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Crystal` (16 documents, 0 failures)
+2026-12-03T14:12:19.716-0500	restoring `Theme-Accessibility-Gen2.dnf-Ada` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.727-0500	restoring `Theme-Accessibility-Gen2.apt-Spark` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.738-0500	restoring `Theme-Accessibility-Gen2.rpm-Crystal` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.743-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Ada` (16 documents, 0 failures)
+2026-12-03T14:12:19.746-0500	finished restoring `Theme-Accessibility-Gen2.apt-Spark` (16 documents, 0 failures)
+2026-12-03T14:12:19.764-0500	finished restoring `Theme-Accessibility-Gen2.rpm-Crystal` (16 documents, 0 failures)
+2026-12-03T14:12:19.775-0500	restoring `Theme-Accessibility-Gen2.apt-Qbasic` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.787-0500	finished restoring `Theme-Accessibility-Gen2.apt-Qbasic` (16 documents, 0 failures)
+2026-12-03T14:12:19.797-0500	restoring `Theme-Accessibility-Gen2.dnf-QBasic_v2` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.808-0500	restoring `Theme-Accessibility-Gen2.dnf-Flathub` from "archive `E:\\ARCHIVE\\service-backups\\mongo-2026-12-03\\Theme-Accessibility-Gen2.archive.gz`"
+2026-12-03T14:12:19.825-0500	finished restoring `Theme-Accessibility-Gen2.dnf-QBasic_v2` (16 documents, 0 failures)
+2026-12-03T14:12:19.828-0500	finished restoring `Theme-Accessibility-Gen2.dnf-Flathub` (16 documents, 0 failures)
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Qbasic`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Scratch-v2`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Crystal`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Cloudflare`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-D`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-R`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Blueslate`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Scratch`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Fsharp`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Neonink`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-StudioNeon`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Pnpm`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.rpm-Blackgold`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Racket`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Swift`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.rpm-Crystal`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Erlang`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-QBasic_v2`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Zig`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Codex`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Spark`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Zig-dark`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Clojure`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Julia`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Factor`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Purescript`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Powershell`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Neonink`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-R`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Caddy`
+2026-12-03T14:12:19.828-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Sgml`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Nim`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Ada`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Crystal`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Qbasic`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Flathub`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Dbase`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Assembly`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Php`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.dnf-Coffeescript`
+2026-12-03T14:12:19.829-0500	no indexes to restore for collection `Theme-Accessibility-Gen2.apt-Spark`
+2026-12-03T14:12:19.829-0500	656 document(s) restored successfully. 0 document(s) failed to restore.
+{
+  "source": "mongodb://127.0.0.1:27017",
+  "destination": "mongodb://127.0.0.1:27018",
+  "server_version": "9.0.4",
+  "service": "AptlantisVisualEngineeringMongoDB",
+  "status": "verified",
+  "comparison": "Initial source, post-dump source, post-restore source and destination inventories match",
+  "databases": {
+    "chromatic_atlas": {
+      "collections": 3,
+      "documents": 1564.0,
+      "archive_sha256": "176040e0a5e32a8bbf385430792856893b60d7df1b249fde7dc077648181241e"
+    },
+    "Theme-Accessibility-Gen1": {
+      "collections": 63,
+      "documents": 1008.0,
+      "archive_sha256": "47f4e0ace340e98df94227b3c443ac676cdf89c121fa839b51b242bcc4d86629"
+    },
+    "Theme-Accessibility-Gen2": {
+      "collections": 41,
+      "documents": 656.0,
+      "archive_sha256": "12e40bf8fa3d03afad0d634435a2b77161644e12d0dcdf46757ef33c3001d081"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "20261118050433-odbxwb6",
+    "name": "@pipeline-brand-generator",
+    "icon": "folder_24dp_D0A754_FILL0_wght400_GRAD0_opsz24.svg",
+    "sort": 1,
+    "sortMode": 15,
+    "closed": false,
+    "subFileCount": 0,
+    "newFlashcardCount": 0,
+    "dueFlashcardCount": 0,
+    "flashcardCount": 0,
+    "encrypted": false,
+    "unlocked": false
+  },
+  {
+    "id": "20261118050659-pcrkiy1",
+    "name": "FIRST GENERATION IMAGE-BASED",
+    "icon": "folder_24dp_D0A754_FILL0_wght400_GRAD0_opsz24.svg",
+    "sort": 2,
+    "sortMode": 15,
+    "closed": false,
+    "subFileCount": 0,
+    "newFlashcardCount": 0,
+    "dueFlashcardCount": 0,
+    "flashcardCount": 0,
+    "encrypted": false,
+    "unlocked": false
+  },
+  {
+    "id": "20261118050016-w4tcu7p",
+    "name": "SKILLS",
+    "icon": "folder_24dp_D0A754_FILL0_wght400_GRAD0_opsz24.svg",
+    "sort": 3,
+    "sortMode": 15,
+    "closed": false,
+    "subFileCount": 0,
+    "newFlashcardCount": 0,
+    "dueFlashcardCount": 0,
+    "flashcardCount": 0,
+    "encrypted": false,
+    "unlocked": false
+  },
+  {
+    "id": "20261118062651-vjqugb3",
+    "name": "AUDITS",
+    "icon": "",
+    "sort": 4,
+    "sortMode": 15,
+    "closed": false,
+    "subFileCount": 0,
+    "newFlashcardCount": 0,
+    "dueFlashcardCount": 0,
+    "flashcardCount": 0,
+    "encrypted": false,
+    "unlocked": false
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "https://themes.aptlantis.net/": {
+    "status": 200,
+    "bytes": 59307,
+    "sha256": "ce425c83b7297ef974376965c3b066c6c8d61f19613d69b6c2cb16a7867d2805",
+    "type": "text/html",
+    "final_url": "https://themes.aptlantis.net/"
+  },
+  "https://themes.aptlantis.net/themes/": {
+    "status": 200,
+    "bytes": 228685,
+    "sha256": "e93573c10c410c210cc053cf3423dd4e892c48c7a981fa38ff81d3f645c1f925",
+    "type": "text/html",
+    "final_url": "https://themes.aptlantis.net/themes/"
+  },
+  "https://themes.aptlantis.net/themes/accessibility/": {
+    "status": 200,
+    "bytes": 609570,
+    "sha256": "9fa2d9e1163e6d3253887f7742abf5f43024c07e3377794b0919e06ae3e64f25",
+    "type": "text/html",
+    "final_url": "https://themes.aptlantis.net/themes/accessibility/"
+  },
+  "https://themes.aptlantis.net/_astro/common.CAunVKTQ.css": {
+    "status": 200,
+    "bytes": 68652,
+    "sha256": "f3a13e57fa36ec7c0b58507847cf2bcfaff6637d5a9ce45d95d476e0493d5fa7",
+    "type": "text/css",
+    "final_url": "https://themes.aptlantis.net/_astro/common.CAunVKTQ.css"
+  },
+  "https://themes.aptlantis.net/downloads/2026-10-31/apt-BlackGold/apt-blackgold-powerpoint-sample.pdf": {
+    "status": 200,
+    "bytes": 228754,
+    "sha256": "d993f48f61cc2e44c7fb19250559d63036bbdd11915e52ff15aa0b5bc62f57ce",
+    "type": "application/pdf",
+    "final_url": "https://themes.aptlantis.net/downloads/2026-10-31/apt-BlackGold/apt-blackgold-powerpoint-sample.pdf"
+  },
+  "https://aptlantis.net/": {
+    "status": 200,
+    "bytes": 44670,
+    "sha256": "d0014d2d8a08a2f7f1647111c28fd4af89b6256c4ac6cf1f2d333664a0167142",
+    "type": "text/html",
+    "final_url": "https://aptlantis.net/"
+  },
+  "https://wizard.aptlantis.net/": {
+    "status": 200,
+    "bytes": 20753,
+    "sha256": "e2eb1927315dfde0995d276a4685d9c7a3df41dd57f06d153ea0212d996af1fa",
+    "type": "text/html",
+    "final_url": "https://wizard.aptlantis.net/"
+  }
+}

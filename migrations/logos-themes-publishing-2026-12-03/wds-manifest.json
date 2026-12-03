@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "tool": "wds-validate",
+  "version": "0.1.0",
+  "data": {
+    "findings_count": 0
+  },
+  "errors": [],
+  "warnings": []
+}

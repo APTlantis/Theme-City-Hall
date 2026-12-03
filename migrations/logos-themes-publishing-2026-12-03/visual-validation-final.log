@@ -1,0 +1,37 @@
+$ python -X utf8 -B scripts/verify-boundary.py && node scripts/verify-refresh.mjs && node scripts/verify-approvals.mjs && node scripts/verify-atlas.mjs && node scripts/verify-theme-previews.mjs && node scripts/validate.mjs --root .private/visual-preview-dist && node scripts/visual-built-check.mjs .private/visual-preview-dist
+{
+  "schema": "logos-themes.refresh-boundary.v1",
+  "reviewed": "2026-11-18",
+  "results": {
+    "production": {
+      "files": 38770,
+      "changed": []
+    },
+    "records": {
+      "files": 10206,
+      "changed": []
+    },
+    "terminal": {
+      "files": 99,
+      "changed": []
+    },
+    "selectedSourceRuns": {
+      "runs": 46,
+      "files": 16427,
+      "changed": []
+    }
+  },
+  "passed": true
+}
+Verified 46 themes, 690 hash-pinned audits, 103 Windows Terminal selections, 46 Alacritty profiles and scheme downloads.
+Verified 27 scoped approval rows, seven screenshot sets, 26 presentation pairs, 73 exact supplied assets and Atlas approval parity.
+Verified 46 themes, 1472 canonical identities, 460 examples, 14319 Atlas asset hashes, dataset parity, offline dependencies, historical hashes and token origins. No files written.
+Verified 46 identities, 149 terminal profiles, 153 preview hashes and 98 curated supplied assets.
+Validated 3673 HTML pages and 110127 local link/asset references.
+Content gate: 93 methods, 15 theme topics, 5 logo topics, 37125 reviewed public assets; Pagefind present.
+{
+  "missingRoutes": [],
+  "missingAnchors": [],
+  "scriptBudgetFailures": 0,
+  "maximumApplicationGzipBytes": 40168
+}

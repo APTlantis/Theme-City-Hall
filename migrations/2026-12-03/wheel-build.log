@@ -1,0 +1,304 @@
+warning: The cache directory `.build\uv-cache` is inside the build source directory `.` and may be included in distributions
+Building wheel...
+running egg_info
+writing aptlantis_theme_pipeline.egg-info\PKG-INFO
+writing dependency_links to aptlantis_theme_pipeline.egg-info\dependency_links.txt
+writing entry points to aptlantis_theme_pipeline.egg-info\entry_points.txt
+writing requirements to aptlantis_theme_pipeline.egg-info\requires.txt
+writing top-level names to aptlantis_theme_pipeline.egg-info\top_level.txt
+reading manifest file 'aptlantis_theme_pipeline.egg-info\SOURCES.txt'
+writing manifest file 'aptlantis_theme_pipeline.egg-info\SOURCES.txt'
+running bdist_wheel
+running build
+running build_py
+copying apt_theme\utilization\mongo.py -> build\lib\apt_theme\utilization
+running egg_info
+writing aptlantis_theme_pipeline.egg-info\PKG-INFO
+writing dependency_links to aptlantis_theme_pipeline.egg-info\dependency_links.txt
+writing entry points to aptlantis_theme_pipeline.egg-info\entry_points.txt
+writing requirements to aptlantis_theme_pipeline.egg-info\requires.txt
+writing top-level names to aptlantis_theme_pipeline.egg-info\top_level.txt
+reading manifest file 'aptlantis_theme_pipeline.egg-info\SOURCES.txt'
+writing manifest file 'aptlantis_theme_pipeline.egg-info\SOURCES.txt'
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\apt_theme
+copying build\lib\apt_theme\atlas.py -> build\bdist.win-amd64\wheel\.\apt_theme
+creating build\bdist.win-amd64\wheel\apt_theme\atlas_assets
+copying build\lib\apt_theme\atlas_assets\app.js -> build\bdist.win-amd64\wheel\.\apt_theme\atlas_assets
+copying build\lib\apt_theme\atlas_assets\index.html -> build\bdist.win-amd64\wheel\.\apt_theme\atlas_assets
+copying build\lib\apt_theme\atlas_assets\styles.css -> build\bdist.win-amd64\wheel\.\apt_theme\atlas_assets
+copying build\lib\apt_theme\browser_themes.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\chart_examples.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\cli.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\colors.py -> build\bdist.win-amd64\wheel\.\apt_theme
+creating build\bdist.win-amd64\wheel\apt_theme\examples
+creating build\bdist.win-amd64\wheel\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\manifest.json -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.cpp -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\Palette.cs -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.css -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.html -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.js -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.json -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.ps1 -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.py -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.sh -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.sql -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.toml -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\examples\syntax\palette.ts -> build\bdist.win-amd64\wheel\.\apt_theme\examples\syntax
+copying build\lib\apt_theme\exporters.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\extraction.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\finishing.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\identity.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\kmindz.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\mermaid.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\native_editors.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\output_names.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\pipeline.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\powerpoint.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\report.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\sample_deck.mjs -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\semantics.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\siyuan.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\surface_chroma.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\svg_converter.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\svg_examples.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\syntax_examples.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\targets.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\target_palette.py -> build\bdist.win-amd64\wheel\.\apt_theme
+creating build\bdist.win-amd64\wheel\apt_theme\templates
+copying build\lib\apt_theme\templates\aptlantis-clogure-template.pptx -> build\bdist.win-amd64\wheel\.\apt_theme\templates
+copying build\lib\apt_theme\templates\kmindz-contract.json -> build\bdist.win-amd64\wheel\.\apt_theme\templates
+copying build\lib\apt_theme\templates\kmindz-slate-v1.json -> build\bdist.win-amd64\wheel\.\apt_theme\templates
+copying build\lib\apt_theme\templates\kmindz-template.json -> build\bdist.win-amd64\wheel\.\apt_theme\templates
+copying build\lib\apt_theme\templates\provenance.json -> build\bdist.win-amd64\wheel\.\apt_theme\templates
+copying build\lib\apt_theme\transactions.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\typora.py -> build\bdist.win-amd64\wheel\.\apt_theme
+creating build\bdist.win-amd64\wheel\apt_theme\utilization
+copying build\lib\apt_theme\utilization\cli.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\core.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+creating build\bdist.win-amd64\wheel\apt_theme\utilization\data
+copying build\lib\apt_theme\utilization\data\analysis.schema.json -> build\bdist.win-amd64\wheel\.\apt_theme\utilization\data
+copying build\lib\apt_theme\utilization\data\siyuan-profile.json -> build\bdist.win-amd64\wheel\.\apt_theme\utilization\data
+copying build\lib\apt_theme\utilization\inputs.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\limitations.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\mongo.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\report.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\__init__.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+copying build\lib\apt_theme\utilization\__main__.py -> build\bdist.win-amd64\wheel\.\apt_theme\utilization
+creating build\bdist.win-amd64\wheel\apt_theme\vendor
+creating build\bdist.win-amd64\wheel\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-dialog-dialog.css -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-dialog-dialog.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-edit-matchbrackets.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-hint-show-hint.css -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-hint-show-hint.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-search-match-highlighter.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-search-search.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-search-searchcursor.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-selection-active-line.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-addon-selection-mark-selection.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-lib-codemirror.css -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-lib-codemirror.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-mode-javascript-javascript.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-mode-markdown-markdown.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm5-mode-python-python.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\cm6-runtime.mjs -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-autocomplete.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-commands.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lang-css.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lang-html.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lang-javascript.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lang-markdown.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lang-python.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-language.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-lint.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-search.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-state.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-streamparser.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror-view.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-codemirror.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-crelt.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-dompurify.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-common.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-css.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-highlight.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-html.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-javascript.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-lr.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-markdown.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-lezer-python.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-marijn-find-cluster-break.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-marked.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-style-mod.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-types-trusted-types.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\LICENSE-w3c-keyname.txt -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\manifest.json -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\markdown.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+copying build\lib\apt_theme\vendor\browser-themes\package-lock.json -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\browser-themes
+creating build\bdist.win-amd64\wheel\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\components.json -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\LICENSE -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\manifest.json -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-bash.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-c.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-clike.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-core.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-cpp.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-csharp.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-css.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-javascript.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-json.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-markup.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-powershell.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-python.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-sql.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-toml.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\vendor\prism\prism-typescript.js -> build\bdist.win-amd64\wheel\.\apt_theme\vendor\prism
+copying build\lib\apt_theme\visual_targets.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\website.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\__init__.py -> build\bdist.win-amd64\wheel\.\apt_theme
+copying build\lib\apt_theme\__main__.py -> build\bdist.win-amd64\wheel\.\apt_theme
+running install_egg_info
+Copying aptlantis_theme_pipeline.egg-info to build\bdist.win-amd64\wheel\.\aptlantis_theme_pipeline-0.1.0-py3.13.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\aptlantis_theme_pipeline-0.1.0.dist-info\WHEEL
+creating 'E:\\PIPELINES\\Logos-And-Theming\\.build\\e-bootstrap-wheel-final\\.tmp-3jzpx5_p\\aptlantis_theme_pipeline-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'apt_theme/__init__.py'
+adding 'apt_theme/__main__.py'
+adding 'apt_theme/atlas.py'
+adding 'apt_theme/browser_themes.py'
+adding 'apt_theme/chart_examples.py'
+adding 'apt_theme/cli.py'
+adding 'apt_theme/colors.py'
+adding 'apt_theme/exporters.py'
+adding 'apt_theme/extraction.py'
+adding 'apt_theme/finishing.py'
+adding 'apt_theme/identity.py'
+adding 'apt_theme/kmindz.py'
+adding 'apt_theme/mermaid.py'
+adding 'apt_theme/native_editors.py'
+adding 'apt_theme/output_names.py'
+adding 'apt_theme/pipeline.py'
+adding 'apt_theme/powerpoint.py'
+adding 'apt_theme/report.py'
+adding 'apt_theme/sample_deck.mjs'
+adding 'apt_theme/semantics.py'
+adding 'apt_theme/siyuan.py'
+adding 'apt_theme/surface_chroma.py'
+adding 'apt_theme/svg_converter.py'
+adding 'apt_theme/svg_examples.py'
+adding 'apt_theme/syntax_examples.py'
+adding 'apt_theme/target_palette.py'
+adding 'apt_theme/targets.py'
+adding 'apt_theme/transactions.py'
+adding 'apt_theme/typora.py'
+adding 'apt_theme/visual_targets.py'
+adding 'apt_theme/website.py'
+adding 'apt_theme/atlas_assets/app.js'
+adding 'apt_theme/atlas_assets/index.html'
+adding 'apt_theme/atlas_assets/styles.css'
+adding 'apt_theme/examples/syntax/Palette.cs'
+adding 'apt_theme/examples/syntax/manifest.json'
+adding 'apt_theme/examples/syntax/palette.cpp'
+adding 'apt_theme/examples/syntax/palette.css'
+adding 'apt_theme/examples/syntax/palette.html'
+adding 'apt_theme/examples/syntax/palette.js'
+adding 'apt_theme/examples/syntax/palette.json'
+adding 'apt_theme/examples/syntax/palette.ps1'
+adding 'apt_theme/examples/syntax/palette.py'
+adding 'apt_theme/examples/syntax/palette.sh'
+adding 'apt_theme/examples/syntax/palette.sql'
+adding 'apt_theme/examples/syntax/palette.toml'
+adding 'apt_theme/examples/syntax/palette.ts'
+adding 'apt_theme/templates/aptlantis-clogure-template.pptx'
+adding 'apt_theme/templates/kmindz-contract.json'
+adding 'apt_theme/templates/kmindz-slate-v1.json'
+adding 'apt_theme/templates/kmindz-template.json'
+adding 'apt_theme/templates/provenance.json'
+adding 'apt_theme/utilization/__init__.py'
+adding 'apt_theme/utilization/__main__.py'
+adding 'apt_theme/utilization/cli.py'
+adding 'apt_theme/utilization/core.py'
+adding 'apt_theme/utilization/inputs.py'
+adding 'apt_theme/utilization/limitations.py'
+adding 'apt_theme/utilization/mongo.py'
+adding 'apt_theme/utilization/report.py'
+adding 'apt_theme/utilization/data/analysis.schema.json'
+adding 'apt_theme/utilization/data/siyuan-profile.json'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-autocomplete.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-commands.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lang-css.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lang-html.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lang-javascript.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lang-markdown.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lang-python.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-language.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-lint.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-search.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-state.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-streamparser.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror-view.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-codemirror.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-crelt.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-dompurify.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-common.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-css.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-highlight.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-html.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-javascript.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-lr.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-markdown.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-lezer-python.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-marijn-find-cluster-break.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-marked.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-style-mod.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-types-trusted-types.txt'
+adding 'apt_theme/vendor/browser-themes/LICENSE-w3c-keyname.txt'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-dialog-dialog.css'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-dialog-dialog.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-edit-matchbrackets.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-hint-show-hint.css'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-hint-show-hint.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-search-match-highlighter.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-search-search.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-search-searchcursor.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-selection-active-line.js'
+adding 'apt_theme/vendor/browser-themes/cm5-addon-selection-mark-selection.js'
+adding 'apt_theme/vendor/browser-themes/cm5-lib-codemirror.css'
+adding 'apt_theme/vendor/browser-themes/cm5-lib-codemirror.js'
+adding 'apt_theme/vendor/browser-themes/cm5-mode-javascript-javascript.js'
+adding 'apt_theme/vendor/browser-themes/cm5-mode-markdown-markdown.js'
+adding 'apt_theme/vendor/browser-themes/cm5-mode-python-python.js'
+adding 'apt_theme/vendor/browser-themes/cm6-runtime.mjs'
+adding 'apt_theme/vendor/browser-themes/manifest.json'
+adding 'apt_theme/vendor/browser-themes/markdown.js'
+adding 'apt_theme/vendor/browser-themes/package-lock.json'
+adding 'apt_theme/vendor/prism/LICENSE'
+adding 'apt_theme/vendor/prism/components.json'
+adding 'apt_theme/vendor/prism/manifest.json'
+adding 'apt_theme/vendor/prism/prism-bash.js'
+adding 'apt_theme/vendor/prism/prism-c.js'
+adding 'apt_theme/vendor/prism/prism-clike.js'
+adding 'apt_theme/vendor/prism/prism-core.js'
+adding 'apt_theme/vendor/prism/prism-cpp.js'
+adding 'apt_theme/vendor/prism/prism-csharp.js'
+adding 'apt_theme/vendor/prism/prism-css.js'
+adding 'apt_theme/vendor/prism/prism-javascript.js'
+adding 'apt_theme/vendor/prism/prism-json.js'
+adding 'apt_theme/vendor/prism/prism-markup.js'
+adding 'apt_theme/vendor/prism/prism-powershell.js'
+adding 'apt_theme/vendor/prism/prism-python.js'
+adding 'apt_theme/vendor/prism/prism-sql.js'
+adding 'apt_theme/vendor/prism/prism-toml.js'
+adding 'apt_theme/vendor/prism/prism-typescript.js'
+adding 'aptlantis_theme_pipeline-0.1.0.dist-info/METADATA'
+adding 'aptlantis_theme_pipeline-0.1.0.dist-info/WHEEL'
+adding 'aptlantis_theme_pipeline-0.1.0.dist-info/entry_points.txt'
+adding 'aptlantis_theme_pipeline-0.1.0.dist-info/top_level.txt'
+adding 'aptlantis_theme_pipeline-0.1.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built .build\e-bootstrap-wheel-final\aptlantis_theme_pipeline-0.1.0-py3-none-any.whl
