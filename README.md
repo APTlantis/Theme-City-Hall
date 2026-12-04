@@ -1,3 +1,17 @@
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/dots.svg?title=Visual%20Engineering%20City%20Hall&amp;subtitle=Delegated%20governance%20for%20the%20E%20drive&amp;logo=false&amp;theme=slate&amp;font=geist&amp;mode=dark" /><img alt="Visual Engineering City Hall | Delegated governance for the E drive" src="https://shieldcn.dev/header/dots.svg?title=Visual%20Engineering%20City%20Hall&amp;subtitle=Delegated%20governance%20for%20the%20E%20drive&amp;logo=false&amp;theme=slate&amp;font=geist&amp;mode=light" /></picture>
+</p>
+
+<p align="center">
+  <a href="D:/.city_hall/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Authority-Aptlantis%20City%20Hall-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=dark" /><img alt="Authority | Aptlantis City Hall" src="https://shieldcn.dev/badge/Authority-Aptlantis%20City%20Hall-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=light" /></picture></a>
+  <a href="#visual-engineering-city-hall"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Jurisdiction-Division%20charter-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=dark" /><img alt="Jurisdiction | Division charter" src="https://shieldcn.dev/badge/Jurisdiction-Division%20charter-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=light" /></picture></a>
+  <a href="bootstrap-completion.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Acceptance-Bootstrap%20record-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=dark" /><img alt="Acceptance | Bootstrap record" src="https://shieldcn.dev/badge/Acceptance-Bootstrap%20record-64748b.svg?variant=secondary&amp;theme=slate&amp;font=geist&amp;mode=light" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="../README.md">Visual Engineering</a> · <a href="CITY-HALL.manifest.toml">Governance manifest</a> · <a href="migrations/2026-12-03/README.md">Operating record</a>
+</p>
+
 # Visual Engineering City Hall
 
 Aptlantis delegates visual engineering project registration, artifact ownership, local evaluation procedures, and operational coordination to this division. The jurisdiction covers work registered on the E: Visual Engineering volume. [Aptlantis City Hall](D:/.city_hall/README.md) remains the authority for Aptlantis-wide standards and approval of changes to those standards.
